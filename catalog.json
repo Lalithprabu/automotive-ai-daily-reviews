@@ -743,7 +743,7 @@
       "summary": "Is the driver impaired? Label as a masked token",
       "folder": "day-76-driver-idmae",
       "gif": "day-76-driver-idmae/assets/idmae_simulation.gif"
-    }
+    },
     {"day": 77, "name": "DecayFormer", "title": "Hybrid SSM-Attention for Battery Degradation Trajectories", "arxiv": "2611.19116",
      "domain": "battery", "summary": "A battery's whole life from its first 100 cycles",
      "folder": "day-77-battery-decayformer", "gif": "day-77-battery-decayformer/assets/decayformer_simulation.gif"},
@@ -761,7 +761,10 @@
      "folder": "day-81-v2x-noisytraj", "gif": "day-81-v2x-noisytraj/assets/noisytraj_simulation.gif"},
     {"day": 82, "name": "RadarOSV", "title": "RadarOSV: Unified Scene and Motion Perception from mmWave Radars", "arxiv": "2611.30078",
      "domain": "perception", "summary": "Second radar fixes speed aliasing",
-     "folder": "day-82-radarosv", "gif": "day-82-radarosv/assets/radarosv_simulation.gif"}
+     "folder": "day-82-radarosv", "gif": "day-82-radarosv/assets/radarosv_simulation.gif"},
+    {"day": 83, "name": "ObsBridge", "title": "ObsBridge: Observation-Grounded Conditioning for Ego Trajectory Prediction", "arxiv": "2611.32447", "domain": "prediction", "summary": "Forecasting pedestrians from broken tracks", "folder": "day-83-obsbridge", "gif": "day-83-obsbridge/assets/obsbridge_simulation.gif"},
+    {"day": 84, "name": "GeoTex", "title": "Geometry-as-Texture 4D Occupancy Forecasting", "arxiv": "2611.33693", "domain": "prediction", "summary": "Forecasting the 3D voxel world around the car", "folder": "day-84-geotex", "gif": "day-84-geotex/assets/geotex_simulation.gif"},
+    {"day": 85, "name": "ProMo-CoOp", "title": "Trajectory Prediction via Probabilistic Modes and Constrained Optimization", "arxiv": "2611.28720", "domain": "prediction", "summary": "Trajectory forecasts that obey red lights", "folder": "day-85-promocoop", "gif": "day-85-promocoop/assets/promocoop_simulation.gif"}
   ],
   "legs": [
     {

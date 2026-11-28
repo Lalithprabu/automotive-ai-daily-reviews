@@ -1,0 +1,1 @@
+gmm_K32_s0 converged=True iters=62 571s

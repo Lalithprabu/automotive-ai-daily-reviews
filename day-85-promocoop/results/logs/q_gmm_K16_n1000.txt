@@ -1,0 +1,1 @@
+gmm_K16_s0_n1000 converged=True iters=52 2s

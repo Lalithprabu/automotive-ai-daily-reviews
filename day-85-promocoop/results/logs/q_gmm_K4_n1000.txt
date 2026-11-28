@@ -1,0 +1,1 @@
+gmm_K4_s0_n1000 converged=True iters=36 1s

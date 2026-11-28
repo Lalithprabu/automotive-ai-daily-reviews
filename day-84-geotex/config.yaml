@@ -1,0 +1,16 @@
+# Day 84 - GeoTex-style 4D occupancy forecasting (toy). Values used for the reported results.
+grid: {X: 32, Y: 32, Z: 8, classes: 10, ego_row: 8}
+time: {dt_s: 0.5, observed: 3, future: 6}
+data: {train_rollouts: 1200, train_len: 20, test_sequences: 400, seed_train: 1, seed_test: 2}
+autoencoder:
+  latent: {channels: 16, downsample: 2}          # (16, 16, 16) per frame
+  channelized: {embed: 8, width: 96}             # 864,560 params
+  geotex: {embed: 8, d3: 12, width: 64, height_slots: 4}   # 383,846 params
+  train: {steps: 2500, batch: 32, lr: 2.0e-3, loss: class-weighted CE (freq^-0.5)}
+forecaster:
+  width: 64
+  blocks: 4
+  configs: {ar: [memory: false, residual: false], mem: [true, false], res: [false, true], full: [true, true]}
+  train: {steps: 1500, batch: 32, lr: 1.0e-3, loss: latent MSE over the 6-step rollout}
+decoder_adaptation: {steps: 300, batch: 8 windows (48 frames), lr: 3.0e-4}
+evaluation: {metric: "IoU (occupied vs empty) and mIoU over 9 classes, averaged over 6 horizons", bootstrap: 1000}

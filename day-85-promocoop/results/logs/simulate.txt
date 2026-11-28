@@ -1,0 +1,27 @@
+188 frames -> /home/claude/day-85-promocoop/assets/promocoop_simulation.gif
+{
+ "info": [
+  {
+   "base": 0.3775372807380216,
+   "pm": 0.4264638338648919,
+   "base_wins": 45,
+   "frames": 60
+  },
+  {
+   "base": 0.3535780866443155,
+   "pm": 0.41432435899022546,
+   "base_wins": 41,
+   "frames": 60
+  },
+  {
+   "base": 0.35072350665092256,
+   "pm": 0.40875380559458974,
+   "base_wins": 43,
+   "frames": 60
+  }
+ ],
+ "k_rand": 2934,
+ "k_run": 310,
+ "k_med": 3556,
+ "pool_base_wins": 12
+}

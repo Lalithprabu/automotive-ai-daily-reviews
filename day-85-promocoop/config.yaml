@@ -1,0 +1,27 @@
+# Day 85 - ProMo-CoOp toy (all values are my construction; the abstract gives none)
+world:
+  sim_dt: 0.1            # s
+  record_dt: 0.2         # s (5 Hz)
+  history_steps: 10      # 2 s incl. current point
+  future_steps: 15       # 3 s
+  stop_line_y: -12.0     # m, canonical south-approach frame
+  signal_cycle: 24.0     # s: N-S green 10, all-red 2, E-W green 10, all-red 2
+  p_runner: 0.06         # share of vehicles that ignore red lights
+  history_noise: 0.08    # m
+splits:                  # simulator seeds and durations (s)
+  train: {seeds: [100, 101, 102], duration: 1800}
+  val:   {seeds: [200], duration: 900}
+  test:  {seeds: [300], duration: 1800}
+promocoop:
+  gmm_K_grid_full: [6, 8, 12, 16, 24, 32, 48, 64, 96]   # chosen on validation minADE6
+  gmm_K_grid_n1000: [8, 16]
+  qp_lambda_grid: [0.0, 0.001, 0.003, 0.01, 0.03]      # acceleration weight, chosen on validation
+  admm_iters: 300
+  top_k: 6
+  stl_gate_tau: 0.5      # enforce the red-light rule if P_cfm(phi) >= tau
+  cfm_samples: 64
+baselines:
+  deep_mtp: {K: 6, width: 384, depth: 4, steps: 12000, batch: 256, lr: 1.0e-3}
+  cfm:      {width: 256, depth: 4, steps: 12000, batch: 256, lr: 1.0e-3, euler_steps: 16}
+  small_data_steps: 4000
+seeds: [0, 1, 2]

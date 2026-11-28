@@ -1,0 +1,1 @@
+gmm_K24_s0 converged=True iters=45 378s

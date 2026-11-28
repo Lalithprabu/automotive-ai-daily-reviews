@@ -1,0 +1,10 @@
+# Day 83 - ObsBridge-style toy (all values are my choices, not the paper's)
+n_train: 16000        # synthetic scenes (4-10 pedestrians each)
+n_test: 2000
+batch: 64             # scenes per step
+est_steps: 3000       # history estimator (then frozen)
+steps: 12000         # each predictor
+lr: 0.002
+d: 64
+samples: 20           # K for minADE@20 / minFDE@20
+flow_steps: 10        # Euler steps at sampling time

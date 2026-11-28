@@ -1,0 +1,1 @@
+gmm_K6_s0 converged=True iters=20 44s

@@ -1,0 +1,32 @@
+[rawvideo @ 0x565492b0e100] Stream #0: not enough frames to estimate rate; consider increasing probesize
+102 frames -> /home/claude/day-84-geotex/assets/geotex_simulation.gif
+{
+ "info": [
+  {
+   "seed": 84,
+   "base": 0.6327506859425562,
+   "geo": 0.6778274556558592,
+   "base_wins_frames": 0,
+   "frames": 32
+  },
+  {
+   "seed": 3053,
+   "base": 0.6857751866275814,
+   "geo": 0.7232969516535733,
+   "base_wins_frames": 6,
+   "frames": 32
+  },
+  {
+   "seed": 3015,
+   "base": 0.6772834082887793,
+   "geo": 0.7098861949163472,
+   "base_wins_frames": 2,
+   "frames": 32
+  }
+ ],
+ "n_pool": 60,
+ "n_win": 59,
+ "n_loss": 1,
+ "pool_mean_base": 0.673431408721798,
+ "pool_mean_geo": 0.7093985920035561
+}

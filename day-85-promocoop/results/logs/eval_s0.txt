@@ -1,0 +1,13 @@
+cv 0 {'minade': 2.421, 'minfde': 5.76, 'ade1': 2.421, 'run_ade1': 2.27, 'red_ill1': 0.364}
+mtp 0 {'minade': 0.172, 'minfde': 0.221, 'ade1': 0.392, 'run_ade1': 1.261, 'red_ill1': 0.001}
+cfm 0 {'minade': 0.251, 'minfde': 0.395, 'ade1': 0.545, 'run_ade1': 1.613, 'red_ill1': 0.003}
+gmm 0 {'minade': 0.24, 'minfde': 0.359, 'ade1': 0.424, 'run_ade1': 1.017, 'red_ill1': 0.002}
+promo 0 {'minade': 0.24, 'minfde': 0.359, 'ade1': 0.424, 'run_ade1': 1.017, 'red_ill1': 0.002}
+promo_always 0 {'minade': 0.263, 'minfde': 0.412, 'ade1': 0.446, 'run_ade1': 7.807, 'red_ill1': 0.0}
+promo_cfm 0 {'minade': 0.242, 'minfde': 0.364, 'ade1': 0.425, 'run_ade1': 1.051, 'red_ill1': 0.0}
+mtp_n1000 0 {'minade': 0.423, 'minfde': 0.651, 'ade1': 0.731, 'run_ade1': 2.652, 'red_ill1': 0.036}
+cfm_n1000 0 {'minade': 0.386, 'minfde': 0.725, 'ade1': 0.685, 'run_ade1': 1.876, 'red_ill1': 0.026}
+gmm_n1000 0 {'minade': 0.508, 'minfde': 0.992, 'ade1': 0.776, 'run_ade1': 2.487, 'red_ill1': 0.029}
+promo_n1000 0 {'minade': 0.506, 'minfde': 0.993, 'ade1': 0.772, 'run_ade1': 2.454, 'red_ill1': 0.034}
+promo_always_n1000 0 {'minade': 0.524, 'minfde': 1.035, 'ade1': 0.784, 'run_ade1': 7.632, 'red_ill1': 0.0}
+promo_cfm_n1000 0 {'minade': 0.506, 'minfde': 0.993, 'ade1': 0.771, 'run_ade1': 2.457, 'red_ill1': 0.011}

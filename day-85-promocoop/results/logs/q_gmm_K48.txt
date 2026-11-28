@@ -1,0 +1,1 @@
+gmm_K48_s0 converged=True iters=34 595s

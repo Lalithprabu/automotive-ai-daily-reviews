@@ -1,0 +1,1 @@
+gmm_K12_s0 converged=True iters=35 142s

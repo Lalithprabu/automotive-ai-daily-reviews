@@ -1,0 +1,12 @@
+/home/claude/day-85-promocoop/train.py:97: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  log.append((it, float(loss)))
+cfm 0 1000 0 2.3165 0s
+cfm 0 1000 500 0.1604 7s
+cfm 0 1000 1000 0.1375 13s
+cfm 0 1000 1500 0.0996 20s
+cfm 0 1000 2000 0.1159 27s
+cfm 0 1000 2500 0.0888 33s
+cfm 0 1000 3000 0.0665 40s
+cfm 0 1000 3500 0.0707 46s
+cfm 0 1000 3999 0.0748 52s
