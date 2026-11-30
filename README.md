@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="Automotive AI Daily Reviews" width="100%"></p>
 
 <p align="center">
-  <img alt="papers" src="https://img.shields.io/badge/papers%20rebuilt-83-ffb020?style=for-the-badge">
-  <img alt="latest" src="https://img.shields.io/badge/latest-Day%2085-4cc9f0?style=for-the-badge">
-  <img alt="simulations" src="https://img.shields.io/badge/simulations-80-3ddc84?style=for-the-badge">
+  <img alt="papers" src="https://img.shields.io/badge/papers%20rebuilt-84-ffb020?style=for-the-badge">
+  <img alt="latest" src="https://img.shields.io/badge/latest-Day%2086-4cc9f0?style=for-the-badge">
+  <img alt="simulations" src="https://img.shields.io/badge/simulations-81-3ddc84?style=for-the-badge">
   <img alt="pytorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
 </p>
@@ -40,14 +40,14 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 <table>
   <tr>
+    <td align="center" width="33%"><a href="day-86-octr2a/"><img src="day-86-octr2a/assets/octr2a_simulation.gif" width="100%" alt="OCTR2A simulation"></a><br><b>Day 86 · OCTR2A</b><br><sub>Two roadside cameras -> BEV tracks -> forecasts</sub></td>
     <td align="center" width="33%"><a href="day-85-promocoop/"><img src="day-85-promocoop/assets/promocoop_simulation.gif" width="100%" alt="ProMo-CoOp simulation"></a><br><b>Day 85 · ProMo-CoOp</b><br><sub>Trajectory forecasts that obey red lights</sub></td>
     <td align="center" width="33%"><a href="day-84-geotex/"><img src="day-84-geotex/assets/geotex_simulation.gif" width="100%" alt="GeoTex simulation"></a><br><b>Day 84 · GeoTex</b><br><sub>Forecasting the 3D voxel world around the car</sub></td>
-    <td align="center" width="33%"><a href="day-83-obsbridge/"><img src="day-83-obsbridge/assets/obsbridge_simulation.gif" width="100%" alt="ObsBridge simulation"></a><br><b>Day 83 · ObsBridge</b><br><sub>Forecasting pedestrians from broken tracks</sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="day-83-obsbridge/"><img src="day-83-obsbridge/assets/obsbridge_simulation.gif" width="100%" alt="ObsBridge simulation"></a><br><b>Day 83 · ObsBridge</b><br><sub>Forecasting pedestrians from broken tracks</sub></td>
     <td align="center" width="33%"><a href="day-82-radarosv/"><img src="day-82-radarosv/assets/radarosv_simulation.gif" width="100%" alt="RadarOSV simulation"></a><br><b>Day 82 · RadarOSV</b><br><sub>Second radar fixes speed aliasing</sub></td>
     <td align="center" width="33%"><a href="day-81-v2x-noisytraj/"><img src="day-81-v2x-noisytraj/assets/noisytraj_simulation.gif" width="100%" alt="NoisyV2X simulation"></a><br><b>Day 81 · NoisyV2X</b><br><sub>Denoise the input, or retrain on noisy data?</sub></td>
-    <td align="center" width="33%"><a href="day-80-planning-ggdriver/"><img src="day-80-planning-ggdriver/assets/ggdriver_simulation.gif" width="100%" alt="GGDriver simulation"></a><br><b>Day 80 · GGDriver</b><br><sub>Each candidate path reads its own camera patches</sub></td>
   </tr>
 </table>
 
@@ -56,7 +56,7 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 | Domain | What it covers | Papers |
 |---|---|---|
 | 👁️ [Perception](#-perception) | Cameras, radar, LiDAR, depth, HD maps and 3D occupancy | 14 |
-| 🔮 [Prediction & forecasting](#-prediction--forecasting) | Trajectories, intentions and future occupancy of other road users | 27 |
+| 🔮 [Prediction & forecasting](#-prediction--forecasting) | Trajectories, intentions and future occupancy of other road users | 28 |
 | 🧭 [Planning & end-to-end driving](#-planning--end-to-end-driving) | World models and planners that decide where the car goes | 18 |
 | 📡 [V2X & cooperative driving](#-v2x--cooperative-driving) | Cars and roadside units sharing what they see, despite delay and loss | 12 |
 | 🔋 [EV battery & vehicle health](#-ev-battery--vehicle-health) | Degradation, remaining useful life and health monitoring | 4 |
@@ -87,10 +87,11 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 ### 🔮 Prediction & forecasting
 
-<details open><summary><b>27 papers</b>: Trajectories, intentions and future occupancy of other road users</summary>
+<details open><summary><b>28 papers</b>: Trajectories, intentions and future occupancy of other road users</summary>
 
 | Day | Paper | In one line | arXiv | Demo |
 |---|---|---|---|---|
+| 86 | [**OCTR2A**](day-86-octr2a/) · RGB-to-BEV Trajectory Projection and Forecasting at Intersections | Two roadside cameras -> BEV tracks -> forecasts | [2611.24352](https://arxiv.org/abs/2611.24352) | [▶ GIF](day-86-octr2a/assets/octr2a_simulation.gif) |
 | 85 | [**ProMo-CoOp**](day-85-promocoop/) · Trajectory Prediction via Probabilistic Modes and Constrained Optimization | Trajectory forecasts that obey red lights | [2611.28720](https://arxiv.org/abs/2611.28720) | [▶ GIF](day-85-promocoop/assets/promocoop_simulation.gif) |
 | 84 | [**GeoTex**](day-84-geotex/) · Geometry-as-Texture 4D Occupancy Forecasting | Forecasting the 3D voxel world around the car | [2611.33693](https://arxiv.org/abs/2611.33693) | [▶ GIF](day-84-geotex/assets/geotex_simulation.gif) |
 | 83 | [**ObsBridge**](day-83-obsbridge/) · ObsBridge: Observation-Grounded Conditioning for Ego Trajectory Prediction | Forecasting pedestrians from broken tracks | [2611.32447](https://arxiv.org/abs/2611.32447) | [▶ GIF](day-83-obsbridge/assets/obsbridge_simulation.gif) |
@@ -205,6 +206,7 @@ Every week the daily rebuilds are bundled into one recap: a carousel, a narrated
 
 | Leg | Days | Papers | Format |
 |---|---|---|---|
+| [Leg 11](road-trip/AI-Road-Trip-Leg11-CrashTest.mp4) | 73–86 | PET-MPC, DPC-Friction, ID-MAE, DecayFormer, SpecFlow, TriModalWM, GGDriver, NoisyV2X, RadarOSV, ObsBridge, GeoTex, ProMo-CoOp, OCTR2A | 60-second crash-test video |
 | [Leg 10](road-trip/AI-Road-Trip-Leg10-Overview.png) | 67–72 | CoMET, LOWP, RaMOD, FlowBatt, ForeseeDrive, FloCOS | One-image overview |
 | [Leg 9](road-trip/AI-Road-Trip-Leg9.mp4) | 60–65 | INTERACT-Slots, RFWorld, EvoOcc, NegWAM, VFlash, MotoVerse | Video |
 | [Leg 8](road-trip/AI-Road-Trip-Leg8-Narrated-Male.mp4) | 52–58 | SafeDriveVLA, CWT-RUL, SpatialBEV, FastBEVFusion, LinkDreamer, eCoMAE, Motion-Onset-GNN | Narrated video |
@@ -222,7 +224,7 @@ Every `day-NN-*/` folder is self-contained:
 
 ```bash
 git clone https://github.com/Lalithprabu/automotive-ai-daily-reviews.git
-cd automotive-ai-daily-reviews/day-85-promocoop
+cd automotive-ai-daily-reviews/day-86-octr2a
 pip install -r requirements.txt
 pytest tests/ -v        # unit tests
 python train.py         # trains on synthetic data (see the folder README for flags)
@@ -238,7 +240,7 @@ automotive-ai-daily-reviews/
 ├── README.md              ← you are here (generated by tools/build_readme.py)
 ├── catalog.json           ← one entry per day: the single source of truth
 ├── daily-series-log.md    ← full chronological log (generated)
-├── day-01-sv-wam/ … day-85-promocoop/   ← one self-contained folder per paper
+├── day-01-sv-wam/ … day-86-octr2a/   ← one self-contained folder per paper
 ├── road-trip/             ← weekly recap carousels, videos and overview images
 ├── assets/                ← banner
 ├── docs/PROVENANCE.md     ← how earlier days were sourced and rebuilt

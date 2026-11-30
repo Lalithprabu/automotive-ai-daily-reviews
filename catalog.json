@@ -764,7 +764,10 @@
      "folder": "day-82-radarosv", "gif": "day-82-radarosv/assets/radarosv_simulation.gif"},
     {"day": 83, "name": "ObsBridge", "title": "ObsBridge: Observation-Grounded Conditioning for Ego Trajectory Prediction", "arxiv": "2611.32447", "domain": "prediction", "summary": "Forecasting pedestrians from broken tracks", "folder": "day-83-obsbridge", "gif": "day-83-obsbridge/assets/obsbridge_simulation.gif"},
     {"day": 84, "name": "GeoTex", "title": "Geometry-as-Texture 4D Occupancy Forecasting", "arxiv": "2611.33693", "domain": "prediction", "summary": "Forecasting the 3D voxel world around the car", "folder": "day-84-geotex", "gif": "day-84-geotex/assets/geotex_simulation.gif"},
-    {"day": 85, "name": "ProMo-CoOp", "title": "Trajectory Prediction via Probabilistic Modes and Constrained Optimization", "arxiv": "2611.28720", "domain": "prediction", "summary": "Trajectory forecasts that obey red lights", "folder": "day-85-promocoop", "gif": "day-85-promocoop/assets/promocoop_simulation.gif"}
+    {"day": 85, "name": "ProMo-CoOp", "title": "Trajectory Prediction via Probabilistic Modes and Constrained Optimization", "arxiv": "2611.28720", "domain": "prediction", "summary": "Trajectory forecasts that obey red lights", "folder": "day-85-promocoop", "gif": "day-85-promocoop/assets/promocoop_simulation.gif"},
+    {"day": 86, "name": "OCTR2A", "title": "RGB-to-BEV Trajectory Projection and Forecasting at Intersections", "arxiv": "2611.24352",
+     "domain": "prediction", "summary": "Two roadside cameras -> BEV tracks -> forecasts",
+     "folder": "day-86-octr2a", "gif": "day-86-octr2a/assets/octr2a_simulation.gif"}
   ],
   "legs": [
     {
@@ -895,6 +898,8 @@
           "verdict": "partly"
         }
       ]
-    }
+    },
+    {"leg": 11, "days": [73, 86], "format": "60-second crash-test video", "file": "road-trip/AI-Road-Trip-Leg11-CrashTest.mp4",
+     "title": "Crash test: 14 papers, 5 survived"}
   ]
 }

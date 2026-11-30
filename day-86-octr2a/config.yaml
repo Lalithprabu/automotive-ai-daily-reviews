@@ -1,0 +1,39 @@
+# Day 86 - OCTR2A toy. Values used by the scripts (kept here for reference; the scripts hold the same defaults).
+data:
+  rate_hz: 10
+  obs_frames: 12          # paper: 12 observed
+  fut_frames: 12          # paper: 12 predicted
+  train_seeds: [1, 2, 3]  # 600 s each
+  val_seed: 11            # 300 s
+  test_seed: 21           # 600 s
+cameras:                  # opposite corners, 8 m poles, both look at the junction centre
+  A: [-17.0, -17.0, 8.0]
+  B: [17.0, 17.0, 8.0]
+  image: [1280, 720]
+  focal_px: 760
+detector:
+  px_sigma: 1.5
+  rel_sigma: 0.02
+  p_miss: 0.03
+  p_class_flip: 0.04
+  occlusion_drop: "occluded > 55% -> dropped with p 0.85"
+matching:
+  method: hungarian on size-compensated IPM ground points
+  gate_m: 3.5
+projector:
+  d_model: 128
+  heads: 4
+  layers: 3
+  loss: overlap           # overlap | l2 | l1
+  overlap_scales_m: [0.25, 0.5, 1.0, 2.0, 4.0]
+  steps: 4000
+  batch: 512
+  lr: 1.0e-3
+forecaster:
+  gru_hidden: 128
+  gru_layers: 2
+  train_on: proj          # cascade (proj) | gt
+  steps: 4000
+  batch: 512
+  lr: 1.0e-3
+seeds: [0, 1, 2]
