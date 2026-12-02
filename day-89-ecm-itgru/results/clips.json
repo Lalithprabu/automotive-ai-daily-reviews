@@ -1,0 +1,23 @@
+{
+ "info": [
+  {
+   "scene": "scene 1",
+   "profile": 16,
+   "cell": 8,
+   "rmse300_ours": 0.39016328609529916,
+   "rmse300_raw": 0.5681293416100535,
+   "rmse300_phys": 0.8871296304932677,
+   "frames": 151
+  },
+  {
+   "scene": "scene 2",
+   "profile": 17,
+   "cell": 8,
+   "rmse300_ours": 0.3419423998960968,
+   "rmse300_raw": 0.30759933787236177,
+   "rmse300_phys": 0.8970640715903517,
+   "frames": 151
+  }
+ ],
+ "rule": "s1 rng 89 random cell first profile; s2 largest Ts range"
+}

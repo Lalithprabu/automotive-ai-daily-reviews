@@ -1,0 +1,26 @@
+{
+ "info": [
+  {
+   "scene": "scene 1",
+   "episode": 32,
+   "mmpe_pc": 3.1690196990966797,
+   "mmpe_mlp": 4.323106288909912,
+   "frames": 170
+  },
+  {
+   "scene": "scene 2",
+   "episode": 13,
+   "mmpe_pc": 3.654080629348755,
+   "mmpe_mlp": 3.032696485519409,
+   "frames": 194
+  },
+  {
+   "scene": "scene 3",
+   "episode": 10,
+   "mmpe_pc": 2.97039532661438,
+   "mmpe_mlp": 3.7047157287597656,
+   "frames": 191
+  }
+ ],
+ "rule": "s1 rng 88; s2 most queued vehicle-steps; s3 median PC-NODE MMPE"
+}

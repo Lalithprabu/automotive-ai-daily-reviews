@@ -767,7 +767,13 @@
     {"day": 85, "name": "ProMo-CoOp", "title": "Trajectory Prediction via Probabilistic Modes and Constrained Optimization", "arxiv": "2611.28720", "domain": "prediction", "summary": "Trajectory forecasts that obey red lights", "folder": "day-85-promocoop", "gif": "day-85-promocoop/assets/promocoop_simulation.gif"},
     {"day": 86, "name": "OCTR2A", "title": "RGB-to-BEV Trajectory Projection and Forecasting at Intersections", "arxiv": "2611.24352",
      "domain": "prediction", "summary": "Two roadside cameras -> BEV tracks -> forecasts",
-     "folder": "day-86-octr2a", "gif": "day-86-octr2a/assets/octr2a_simulation.gif"}
+     "folder": "day-86-octr2a", "gif": "day-86-octr2a/assets/octr2a_simulation.gif"},
+    {"day": 88, "name": "PC-NODE", "title": "Physics-Constrained Neural ODEs from Entry/Exit Times", "arxiv": "2611.30577",
+     "domain": "prediction", "summary": "Every car's path from two camera timestamps",
+     "folder": "day-88-pcnode", "gif": "day-88-pcnode/assets/pcnode_simulation.gif"},
+    {"day": 89, "name": "ECM-iTGRU", "title": "Adaptive Physics-Guided Li-ion Battery Temperature Forecasting", "arxiv": "2611.41213",
+     "domain": "prediction", "summary": "Battery temperature 5 min ahead, adapting to each aged cell",
+     "folder": "day-89-ecm-itgru", "gif": "day-89-ecm-itgru/assets/ecm_itgru_simulation.gif"}
   ],
   "legs": [
     {

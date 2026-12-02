@@ -1,0 +1,27 @@
+# ECM-iTGRU toy configuration (all values are my choices; the abstract gives none)
+data:
+  chemistries: [lco, nmc]          # LCO-like and NMC-like synthetic cells
+  profile_seconds: 3600            # 1 Hz
+  cells: {train: 24, val: 6, valaged: 6, test: 10}   # 2 profiles per cell; valaged/test cells are AGED
+  ambient_degC: [5, 45]
+  sensor_noise: {I_A: 0.01, V_V: 0.002, Ts_degC: 0.01}
+window:
+  lookback_s: 300
+  horizon_s: 300
+  block_s: 5                       # decoder step; 10/100/300 s = points 2/20/60
+  origin_stride_s: 10
+model:
+  d_model: 64
+  itransformer: {layers: 2, heads: 4, ff: 128, dropout: 0.05}
+  gru_hidden: 64
+  lora_rank: 4
+train:
+  epochs: 20
+  batch: 128
+  lr: 2.0e-3                       # one-cycle, AdamW wd 1e-4, grad clip 1
+  loss: per-horizon standardised MSE
+online_lora:
+  update_every_s: 60
+  steps: 3
+  batch: 64                        # 48 most recent windows + 16 older
+  lr: 1.0e-3                       # best mean 300 s RMSE over both chemistries on valaged cells (tune_lora.py); never tuned on test

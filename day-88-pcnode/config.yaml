@@ -1,0 +1,20 @@
+# Day 88 - PC-NODE toy setup (all values are my choices, not the paper's)
+road:
+  section_length_m: 125.0
+  car_length_m: 4.5
+  followers_per_platoon: 24
+sensors:
+  eet_sigma_s: 0.05        # camera timestamp noise
+  probe_gps_hz: 1.0
+  probe_gps_sigma_m: 0.5
+truth:
+  world_A: {order: 1, vmax: 15.0, s_jam: 7.0, headway_s: 1.5}       # homogeneous drivers
+  world_B: {order: 2, vmax: "15 x U(0.85,1.15)", s_jam: "U(6,8)", headway_s: "U(1.2,1.8)", tau_s: "U(0.6,1.4)"}
+data: {train: 48, val: 12, test: 64, sparse_train: 6, horizon_s: 100}
+model:
+  dt_s: 0.2
+  gap_min_m: 1.0
+  monotone_mlp_width: 16
+  unconstrained_mlp_width: 32
+train: {steps: 500, lr: 0.02, schedule: one_cycle, loss: huber(delta=2 s) on exit times, select: best val exit MAE}
+seeds: [0, 1, 2]
