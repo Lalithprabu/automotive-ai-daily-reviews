@@ -1,0 +1,51 @@
+level_0.0 {'aug_s0': 0.1644, 'clean_s0': 0.5077, 'clean_s1': 0.5102, 'clean_s2': 0.5105, 'mix_s0': 0.4398, 'mix_s1': 0.4534, 'mix_s2': 0.3725, 'novel_s0': 0.4199}
+level_0.25 {'aug_s0': 0.155, 'clean_s0': 0.0274, 'clean_s1': 0.0264, 'clean_s2': 0.0381, 'mix_s0': 0.167, 'mix_s1': 0.1646, 'mix_s2': 0.1649, 'novel_s0': 0.2227}
+level_0.5 {'aug_s0': 0.137, 'clean_s0': 0.0043, 'clean_s1': 0.0078, 'clean_s2': 0.0345, 'mix_s0': 0.141, 'mix_s1': 0.1609, 'mix_s2': 0.1477, 'novel_s0': 0.0978}
+level_1.0 {'aug_s0': 0.0929, 'clean_s0': 0.0012, 'clean_s1': 0.0017, 'clean_s2': 0.0152, 'mix_s0': 0.092, 'mix_s1': 0.0899, 'mix_s2': 0.0928, 'novel_s0': 0.0358}
+level_2.0 {'aug_s0': 0.0473, 'clean_s0': 0.0003, 'clean_s1': 0.0008, 'clean_s2': 0.0057, 'mix_s0': 0.0435, 'mix_s1': 0.0425, 'mix_s2': 0.0456, 'novel_s0': 0.0115}
+offset_0.5 {'aug_s0': 0.1533, 'clean_s0': 0.4588, 'clean_s1': 0.4782, 'clean_s2': 0.476, 'mix_s0': 0.3782, 'mix_s1': 0.382, 'mix_s2': 0.3524, 'novel_s0': 0.1324}
+velonly_0.5 {'aug_s0': 0.1627, 'clean_s0': 0.0045, 'clean_s1': 0.0082, 'clean_s2': 0.0367, 'mix_s0': 0.179, 'mix_s1': 0.2054, 'mix_s2': 0.1922, 'novel_s0': 0.4199}
+both_0.5 {'aug_s0': 0.1504, 'clean_s0': 0.0044, 'clean_s1': 0.008, 'clean_s2': 0.0352, 'mix_s0': 0.1608, 'mix_s1': 0.1827, 'mix_s2': 0.1693, 'novel_s0': 0.1324}
+allnoreest_0.5 {'aug_s0': 0.1397, 'clean_s0': 0.052, 'clean_s1': 0.0391, 'clean_s2': 0.0439, 'mix_s0': 0.155, 'mix_s1': 0.1329, 'mix_s2': 0.1391, 'novel_s0': 0.0978}
+pathvel_0.5 {'aug_s0': 0.1593, 'clean_s0': 0.2065, 'clean_s1': 0.2498, 'clean_s2': 0.2216, 'mix_s0': 0.1787, 'mix_s1': 0.1637, 'mix_s2': 0.1654, 'novel_s0': 0.4199}
+pathacc_0.5 {'aug_s0': 0.166, 'clean_s0': 0.0057, 'clean_s1': 0.0091, 'clean_s2': 0.0341, 'mix_s0': 0.1964, 'mix_s1': 0.2179, 'mix_s2': 0.2018, 'novel_s0': 0.4199}
+fd_0.5 {'aug_s0': 0.1471, 'clean_s0': 0.0016, 'clean_s1': 0.0038, 'clean_s2': 0.0272, 'mix_s0': 0.1543, 'mix_s1': 0.1627, 'mix_s2': 0.1664, 'novel_s0': 0.1324}
+kfvel_0.5 {'aug_s0': 0.1461, 'clean_s0': 0.0168, 'clean_s1': 0.0197, 'clean_s2': 0.0403, 'mix_s0': 0.1025, 'mix_s1': 0.1269, 'mix_s2': 0.1333, 'novel_s0': 0.1324}
+kffull_0.5 {'aug_s0': 0.1427, 'clean_s0': 0.017, 'clean_s1': 0.0195, 'clean_s2': 0.0399, 'mix_s0': 0.103, 'mix_s1': 0.132, 'mix_s2': 0.1373, 'novel_s0': 0.1308}
+ls_0.5 {'aug_s0': 0.1454, 'clean_s0': 0.0108, 'clean_s1': 0.0146, 'clean_s2': 0.029, 'mix_s0': 0.0938, 'mix_s1': 0.1082, 'mix_s2': 0.1282, 'novel_s0': 0.1324}
+offset_1.0 {'aug_s0': 0.1283, 'clean_s0': 0.3186, 'clean_s1': 0.3392, 'clean_s2': 0.351, 'mix_s0': 0.2924, 'mix_s1': 0.2921, 'mix_s2': 0.2977, 'novel_s0': 0.0652}
+velonly_1.0 {'aug_s0': 0.1434, 'clean_s0': 0.0008, 'clean_s1': 0.0017, 'clean_s2': 0.0183, 'mix_s0': 0.1388, 'mix_s1': 0.1414, 'mix_s2': 0.1563, 'novel_s0': 0.4199}
+both_1.0 {'aug_s0': 0.1138, 'clean_s0': 0.0008, 'clean_s1': 0.0016, 'clean_s2': 0.0172, 'mix_s0': 0.1131, 'mix_s1': 0.1127, 'mix_s2': 0.125, 'novel_s0': 0.0652}
+allnoreest_1.0 {'aug_s0': 0.1053, 'clean_s0': 0.017, 'clean_s1': 0.017, 'clean_s2': 0.0279, 'mix_s0': 0.0862, 'mix_s1': 0.0889, 'mix_s2': 0.0944, 'novel_s0': 0.0358}
+pathvel_1.0 {'aug_s0': 0.1126, 'clean_s0': 0.0407, 'clean_s1': 0.0652, 'clean_s2': 0.0644, 'mix_s0': 0.0586, 'mix_s1': 0.0626, 'mix_s2': 0.0822, 'novel_s0': 0.4199}
+pathacc_1.0 {'aug_s0': 0.154, 'clean_s0': 0.001, 'clean_s1': 0.0021, 'clean_s2': 0.0215, 'mix_s0': 0.165, 'mix_s1': 0.1454, 'mix_s2': 0.1732, 'novel_s0': 0.4199}
+fd_1.0 {'aug_s0': 0.1138, 'clean_s0': 0.0008, 'clean_s1': 0.0016, 'clean_s2': 0.0172, 'mix_s0': 0.1131, 'mix_s1': 0.1127, 'mix_s2': 0.125, 'novel_s0': 0.0652}
+kfvel_1.0 {'aug_s0': 0.1166, 'clean_s0': 0.0121, 'clean_s1': 0.0154, 'clean_s2': 0.0294, 'mix_s0': 0.0754, 'mix_s1': 0.0896, 'mix_s2': 0.0951, 'novel_s0': 0.0652}
+kffull_1.0 {'aug_s0': 0.1148, 'clean_s0': 0.0119, 'clean_s1': 0.0157, 'clean_s2': 0.0281, 'mix_s0': 0.0751, 'mix_s1': 0.0914, 'mix_s2': 0.0927, 'novel_s0': 0.0646}
+ls_1.0 {'aug_s0': 0.1129, 'clean_s0': 0.0049, 'clean_s1': 0.0088, 'clean_s2': 0.024, 'mix_s0': 0.0842, 'mix_s1': 0.0867, 'mix_s2': 0.0965, 'novel_s0': 0.0652}
+fdclean {'aug_s0': 0.1639, 'clean_s0': 0.4906, 'clean_s1': 0.4886, 'clean_s2': 0.4919, 'mix_s0': 0.4271, 'mix_s1': 0.4454, 'mix_s2': 0.3619, 'novel_s0': 0.4199}
+Traceback (most recent call last):
+  File "/home/claude/day-90-vel-reest/evaluate.py", line 261, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/day-90-vel-reest/evaluate.py", line 187, in main
+    json.dump(S, open(ROOT / "results/summary.json", "w"), indent=1)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/__init__.py", line 181, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/usr/local/lib/python3.13/json/encoder.py", line 435, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/local/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  [Previous line repeated 1 more time]
+  File "/usr/local/lib/python3.13/json/encoder.py", line 442, in _iterencode
+    o = _default(o)
+  File "/usr/local/lib/python3.13/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type ndarray is not JSON serializable

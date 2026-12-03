@@ -1,0 +1,8 @@
+torch>=2.2
+numpy>=1.26
+opencv-python-headless>=4.9
+imageio>=2.34
+imageio-ffmpeg>=0.4
+matplotlib>=3.8
+pyyaml>=6.0
+pytest>=8.0

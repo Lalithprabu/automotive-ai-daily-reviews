@@ -1,0 +1,13 @@
+level_0.25 {'aug_s0': 0.155, 'clean_s0': 0.0274, 'clean_s1': 0.0264, 'clean_s2': 0.0381, 'mix_s0': 0.167, 'mix_s1': 0.1646, 'mix_s2': 0.1649, 'novel_s0': 0.2227}
+level_1.0 {'aug_s0': 0.0929, 'clean_s0': 0.0012, 'clean_s1': 0.0017, 'clean_s2': 0.0152, 'mix_s0': 0.092, 'mix_s1': 0.0899, 'mix_s2': 0.0928, 'novel_s0': 0.0358}
+offset_0.5 {'aug_s0': 0.1533, 'clean_s0': 0.4588, 'clean_s1': 0.4782, 'clean_s2': 0.476, 'mix_s0': 0.3782, 'mix_s1': 0.382, 'mix_s2': 0.3524, 'novel_s0': 0.1324}
+both_0.5 {'aug_s0': 0.1504, 'clean_s0': 0.0044, 'clean_s1': 0.008, 'clean_s2': 0.0352, 'mix_s0': 0.1608, 'mix_s1': 0.1827, 'mix_s2': 0.1693, 'novel_s0': 0.1324}
+pathvel_0.5 {'aug_s0': 0.1593, 'clean_s0': 0.2065, 'clean_s1': 0.2498, 'clean_s2': 0.2216, 'mix_s0': 0.1787, 'mix_s1': 0.1637, 'mix_s2': 0.1654, 'novel_s0': 0.4199}
+fd_0.5 {'aug_s0': 0.1471, 'clean_s0': 0.0016, 'clean_s1': 0.0038, 'clean_s2': 0.0272, 'mix_s0': 0.1543, 'mix_s1': 0.1627, 'mix_s2': 0.1664, 'novel_s0': 0.1324}
+kffull_0.5 {'aug_s0': 0.1427, 'clean_s0': 0.017, 'clean_s1': 0.0195, 'clean_s2': 0.0399, 'mix_s0': 0.103, 'mix_s1': 0.132, 'mix_s2': 0.1373, 'novel_s0': 0.1308}
+offset_1.0 {'aug_s0': 0.1283, 'clean_s0': 0.3186, 'clean_s1': 0.3392, 'clean_s2': 0.351, 'mix_s0': 0.2924, 'mix_s1': 0.2921, 'mix_s2': 0.2977, 'novel_s0': 0.0652}
+both_1.0 {'aug_s0': 0.1138, 'clean_s0': 0.0008, 'clean_s1': 0.0016, 'clean_s2': 0.0172, 'mix_s0': 0.1131, 'mix_s1': 0.1127, 'mix_s2': 0.125, 'novel_s0': 0.0652}
+pathvel_1.0 {'aug_s0': 0.1126, 'clean_s0': 0.0407, 'clean_s1': 0.0652, 'clean_s2': 0.0644, 'mix_s0': 0.0586, 'mix_s1': 0.0626, 'mix_s2': 0.0822, 'novel_s0': 0.4199}
+fd_1.0 {'aug_s0': 0.1138, 'clean_s0': 0.0008, 'clean_s1': 0.0016, 'clean_s2': 0.0172, 'mix_s0': 0.1131, 'mix_s1': 0.1127, 'mix_s2': 0.125, 'novel_s0': 0.0652}
+kffull_1.0 {'aug_s0': 0.1148, 'clean_s0': 0.0119, 'clean_s1': 0.0157, 'clean_s2': 0.0281, 'mix_s0': 0.0751, 'mix_s1': 0.0914, 'mix_s2': 0.0927, 'novel_s0': 0.0646}
+fdclean {'aug_s0': 0.1639, 'clean_s0': 0.4906, 'clean_s1': 0.4886, 'clean_s2': 0.4919, 'mix_s0': 0.4271, 'mix_s1': 0.4454, 'mix_s2': 0.3619, 'novel_s0': 0.4199}

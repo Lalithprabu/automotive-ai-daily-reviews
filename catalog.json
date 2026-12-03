@@ -773,7 +773,10 @@
      "folder": "day-88-pcnode", "gif": "day-88-pcnode/assets/pcnode_simulation.gif"},
     {"day": 89, "name": "ECM-iTGRU", "title": "Adaptive Physics-Guided Li-ion Battery Temperature Forecasting", "arxiv": "2611.41213",
      "domain": "prediction", "summary": "Battery temperature 5 min ahead, adapting to each aged cell",
-     "folder": "day-89-ecm-itgru", "gif": "day-89-ecm-itgru/assets/ecm_itgru_simulation.gif"}
+     "folder": "day-89-ecm-itgru", "gif": "day-89-ecm-itgru/assets/ecm_itgru_simulation.gif"},
+    {"day": 90, "name": "VelReest", "title": "Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise", "arxiv": "2612.02303",
+     "domain": "prediction", "summary": "Why forecasters break on noisy tracks: re-derived velocity, and a 50/50 training fix",
+     "folder": "day-90-vel-reest", "gif": "day-90-vel-reest/assets/vel_reest_simulation.gif"}
   ],
   "legs": [
     {

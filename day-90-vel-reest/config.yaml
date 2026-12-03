@@ -1,0 +1,16 @@
+# Day 90 - velocity re-estimation under tracking noise (toy re-implementation of arXiv 2612.02303)
+data:                 # split: [scenes, seed]
+  train: [12000, 1]
+  val: [800, 2]
+  test: [2500, 3]
+train:
+  d: 64
+  K: 6
+  batch: 128
+  lr: 0.002
+  epochs: 8
+eval:
+  levels: [0.0, 0.25, 0.5, 1.0, 2.0]   # paper: 0, 0.25, 0.5, 1 (default), 2, 3
+  mean_levels: [0.0, 0.25, 0.5, 1.0]   # the paper's "mean over selected severities"
+  paired_levels: [0.5, 1.0]
+  seed: 2612
