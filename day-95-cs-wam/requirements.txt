@@ -1,0 +1,8 @@
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.9
+imageio>=2.34
+imageio-ffmpeg>=0.5
+matplotlib>=3.8
+pytest>=8

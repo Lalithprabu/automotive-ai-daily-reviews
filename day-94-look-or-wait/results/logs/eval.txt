@@ -1,0 +1,68 @@
+vla_s0 {"run": "vla_s0", "ade": {"0": 1.4648852348327637, "1": 1.4327714443206787, "2": 1.3173925876617432, "4": 1.3199641704559326, "6": 1.1599775552749634, "7": 1.0804849863052368}, "fde": {"0": 3.006716728210449, "1": 2.9462225437164307, "2": 2.7529540061950684, "4": 2.7158570289611816, "6": 2.4167323112487793, "7": 2.2304043769836426}, "rho_disp": 0.4272701156506888, "rho_disp_ci": [0.39850569343242065, 0.45412689369980885], "rho_own": 0.38918850337419286, "rho_own_ci": [0.3600819200196729, 0.4163854245042174], "rho_diff_ci": [0.011238290710959428, 0.06544348694705997], "rho_disp_all4": 0.396593631242394, "rho_disp_gain": 0.18963193844116313, "gain_by_quartile": [0.06985626369714737, 0.07797971367835999, 0.26016053557395935, 1.129604697227478], "disp_quartile_edges": [0.5632908195257187, 0.768116295337677, 1.1309016644954681], "gain_mean": 0.384400337934494, "tau": 1.0752163887023924, "gate_rate": 0.28525, "gate_captured": 0.7704911828041077, "gate_captured_ci": [0.7158518776297569, 0.8222290441393852], "own_rate": 0.29175, "own_captured": 0.7039341926574707, "oracle_captured_30": 1.4878538846969604, "gated_ade": 1.1687082052230835, "random_captured": 0.3300655484199524, "aurc": {"random": 1.4648852348327637, "disp": 0.8885466297003701, "own": 1.014882067107532, "oracle": 0.5368466024258368}, "defer_gap_closed": 0.6210286781247705, "defer_gap_closed_own": 0.4848970204592884, "defer_gap_closed_ci": [0.5797813963725565, 0.6560798075426583], "late_gap": 0.7763123512268066, "dose": 
+vla_s1 {"run": "vla_s1", "ade": {"0": 1.4628831148147583, "1": 1.4192001819610596, "2": 1.2814877033233643, "4": 1.3183915615081787, "6": 1.1181529760360718, "7": 1.0502194166183472}, "fde": {"0": 2.999849796295166, "1": 2.9041972160339355, "2": 2.6584837436676025, "4": 2.7091102600097656, "6": 2.3029325008392334, "7": 2.173205614089966}, "rho_disp": 0.43614460376750913, "rho_disp_ci": [0.4095308820101084, 0.4617014714241798], "rho_own": 0.3994265583814964, "rho_own_ci": [0.37054278113194083, 0.4287077170016094], "rho_diff_ci": [0.008701695258079824, 0.0649193430464978], "rho_disp_all4": 0.399347193321516, "rho_disp_gain": 0.20592130278598395, "gain_by_quartile": [0.04454668611288071, 0.12214214354753494, 0.2431776374578476, 1.2407885789871216], "disp_quartile_edges": [0.5422667264938354, 0.7397676408290863, 1.114792674779892], "gain_mean": 0.4126637578010559, "tau": 1.041704225540161, "gate_rate": 0.2865, "gate_captured": 0.7818251848220825, "gate_captured_ci": [0.734584978222847, 0.8194275930523872], "own_rate": 0.28675, "own_captured": 0.6891699433326721, "oracle_captured_30": 1.403295636177063, "gated_ade": 1.1402522325515747, "random_captured": 0.30623382329940796, "aurc": {"random": 1.4628831148147583, "disp": 0.8528593248455145, "own": 0.9845078545431232, "oracle": 0.5253893312048288}, "defer_gap_closed": 0.6506963572817259, "defer_gap_closed_own": 0.5102703277984364, "defer_gap_closed_ci": [0.606541078768332, 0.6874962680152645], "late_gap": 0.8266441822052002, "dose": {"tel
+diff_s0 {"run": "diff_s0", "ade": {"0": 1.3918007612228394, "1": 1.3372732400894165, "2": 1.2106404304504395, "4": 1.2412787675857544, "6": 1.0529953241348267, "7": 0.9994478225708008}, "fde": {"0": 2.9371235370635986, "1": 2.7988104820251465, "2": 2.588438034057617, "4": 2.624966621398926, "6": 2.2515645027160645, "7": 2.119358539581299}, "rho_disp": 0.5480745488116002, "rho_disp_ci": [0.5269057170335266, 0.5708313473162421], "rho_own": 0.4175475143167397, "rho_own_ci": [0.3894504615948855, 0.44220762862795976], "rho_diff_ci": [0.10277963632536555, 0.15854500029917565], "rho_disp_all4": 0.438608529225533, "rho_disp_gain": 0.24026414984027172, "gain_by_quartile": [0.043815046548843384, 0.09681112319231033, 0.28826209902763367, 1.1405237913131714], "disp_quartile_edges": [0.1515873335301876, 0.24241823703050613, 0.6146802604198456], "gain_mean": 0.39235302805900574, "tau": 0.5182464659214019, "gate_rate": 0.295, "gate_captured": 0.7802379727363586, "gate_captured_ci": [0.7417370796203613, 0.8170309364795685], "own_rate": 0.27675, "own_captured": 0.6125397086143494, "oracle_captured_30": 1.2958483695983887, "gated_ade": 1.08567214012146, "random_captured": 0.3022221326828003, "aurc": {"random": 1.3918007612228394, "disp": 0.751396128837351, "own": 0.8564669258545607, "oracle": 0.48572263109533775}, "defer_gap_closed": 0.7067874293526673, "defer_gap_closed_own": 0.5908252473690624, "defer_gap_closed_ci": [0.6857559859941802, 0.7230717922583089], "late_gap": 0.8177649974822998, "dose": {
+diff_s1 {"run": "diff_s1", "ade": {"0": 1.375235676765442, "1": 1.3271098136901855, "2": 1.2154890298843384, "4": 1.2270724773406982, "6": 1.0515551567077637, "7": 0.9998888969421387}, "fde": {"0": 2.893380880355835, "1": 2.775691509246826, "2": 2.60080885887146, "4": 2.5854556560516357, "6": 2.2484853267669678, "7": 2.118363380432129}, "rho_disp": 0.5462593635418161, "rho_disp_ci": [0.5238483370753448, 0.5702092554474038], "rho_own": 0.3937610764387605, "rho_own_ci": [0.36705154931124, 0.42091925231280153], "rho_diff_ci": [0.12384030085776213, 0.18064194750548815], "rho_disp_all4": 0.4342981842686364, "rho_disp_gain": 0.23431269801026042, "gain_by_quartile": [0.03597306087613106, 0.08352988958358765, 0.24283017218112946, 1.1390541791915894], "disp_quartile_edges": [0.19738191738724709, 0.33077551424503326, 0.6854512840509415], "gain_mean": 0.3753468096256256, "tau": 0.6175900638103484, "gate_rate": 0.281, "gate_captured": 0.7783687114715576, "gate_captured_ci": [0.7410162299871444, 0.8171929463744163], "own_rate": 0.28775, "own_captured": 0.577079176902771, "oracle_captured_30": 1.3273463249206543, "gated_ade": 1.0830775499343872, "random_captured": 0.2964206039905548, "aurc": {"random": 1.375235676765442, "disp": 0.7490982923836125, "own": 0.8717213423255353, "oracle": 0.4840026293887196}, "defer_gap_closed": 0.7025518030607347, "defer_gap_closed_own": 0.5649637161929344, "defer_gap_closed_ci": [0.6800240750477194, 0.7220939207496535], "late_gap": 0.775017499923706, "dose": {"tele"
+# Results (synthetic driving snapshots; test: 4,000 held-out scenes, K = 16 samples = 2 halves of 8)
+
+## VLA-lite (autoregressive tokens)
+
+| metric | vla_s0 | vla_s1 | mean |
+|---|---|---|---|
+| ADE front only (m) | 1.465 | 1.463 | **1.464** |
+| ADE all 4 cameras (m) | 1.080 | 1.050 | **1.065** |
+| ADE front+tele (m) | 1.433 | 1.419 | **1.426** |
+| ADE front+sides (m) | 1.160 | 1.118 | **1.139** |
+| FDE@3s front / all (m) | 3.01 / 2.23 | 3.00 / 2.17 | |
+| rho(dispersion, error), front | 0.427 | 0.436 | **0.432** |
+| rho(own uncertainty, error), front | 0.389 | 0.399 | **0.394** |
+| camera gain Q1 (m) | 0.070 | 0.045 | **0.057** |
+| camera gain Q4 (m) | 1.130 | 1.241 | **1.185** |
+| LOOK: camera-on rate | 0.285 | 0.286 | **0.286** |
+| LOOK: benefit captured (dispersion) | 0.770 | 0.782 | **0.776** |
+| LOOK: benefit captured (own unc.) | 0.704 | 0.689 | **0.697** |
+| LOOK: benefit captured (random) | 0.330 | 0.306 | **0.318** |
+| LOOK: benefit captured (oracle 30 %) | 1.488 | 1.403 | **1.446** |
+| WAIT: oracle gap closed (dispersion) | 0.621 | 0.651 | **0.636** |
+| WAIT: oracle gap closed (own unc.) | 0.485 | 0.510 | **0.498** |
+| late gap closed by tele | 0.078 | 0.116 | **0.097** |
+| late gap closed by sides | 0.760 | 0.843 | **0.802** |
+| audit: rho same-half | 0.472 | 0.446 | **0.459** |
+| audit: rho shuffled scenes | 0.020 | 0.003 | **0.011** |
+| audit: partial rho | speed, #visible | 0.360 | 0.373 | **0.367** |
+
+* vla_s0: rho CI 0.399..0.454; own CI 0.360..0.416; disp - own CI +0.011..+0.065; captured CI 0.716..0.822; defer CI 0.580..0.656; gain by quartile +0.07 / +0.08 / +0.26 / +1.13; dose {"tele": 0.078, "left": 0.327, "right": 0.375, "sides": 0.76, "all": 1.0}; rho by half size {'2': 0.24756954639005022, '4': 0.3844297370316488, '8': 0.4272701156506888}; by scenario cmd_lane_change n=1612 F 1.67 A 1.12 on 0.39; yield_ n=850 F 2.17 A 1.55 on 0.53; lead_brake n=755 F 1.42 A 0.99 on 0.29; ped_stop n=299 F 1.66 A 1.31 on 0.29; none n=1355 F 1.14 A 0.91 on 0.12
+* vla_s1: rho CI 0.410..0.462; own CI 0.371..0.429; disp - own CI +0.009..+0.065; captured CI 0.735..0.819; defer CI 0.607..0.687; gain by quartile +0.04 / +0.12 / +0.24 / +1.24; dose {"tele": 0.116, "left": 0.413, "right": 0.352, "sides": 0.843, "all": 1.0}; rho by half size {'2': 0.2611795947245577, '4': 0.3983834655548377, '8': 0.43614460376750913}; by scenario cmd_lane_change n=1612 F 1.64 A 1.09 on 0.41; yield_ n=850 F 2.20 A 1.52 on 0.54; lead_brake n=755 F 1.38 A 0.92 on 0.30; ped_stop n=299 F 1.61 A 1.26 on 0.33; none n=1355 F 1.15 A 0.89 on 0.11
+
+## TruncDiff-lite (anchors + truncated denoising)
+
+| metric | diff_s0 | diff_s1 | mean |
+|---|---|---|---|
+| ADE front only (m) | 1.392 | 1.375 | **1.384** |
+| ADE all 4 cameras (m) | 0.999 | 1.000 | **1.000** |
+| ADE front+tele (m) | 1.337 | 1.327 | **1.332** |
+| ADE front+sides (m) | 1.053 | 1.052 | **1.052** |
+| FDE@3s front / all (m) | 2.94 / 2.12 | 2.89 / 2.12 | |
+| rho(dispersion, error), front | 0.548 | 0.546 | **0.547** |
+| rho(own uncertainty, error), front | 0.418 | 0.394 | **0.406** |
+| camera gain Q1 (m) | 0.044 | 0.036 | **0.040** |
+| camera gain Q4 (m) | 1.141 | 1.139 | **1.140** |
+| LOOK: camera-on rate | 0.295 | 0.281 | **0.288** |
+| LOOK: benefit captured (dispersion) | 0.780 | 0.778 | **0.779** |
+| LOOK: benefit captured (own unc.) | 0.613 | 0.577 | **0.595** |
+| LOOK: benefit captured (random) | 0.302 | 0.296 | **0.299** |
+| LOOK: benefit captured (oracle 30 %) | 1.296 | 1.327 | **1.312** |
+| WAIT: oracle gap closed (dispersion) | 0.707 | 0.703 | **0.705** |
+| WAIT: oracle gap closed (own unc.) | 0.591 | 0.565 | **0.578** |
+| late gap closed by tele | 0.169 | 0.152 | **0.160** |
+| late gap closed by sides | 0.838 | 0.832 | **0.835** |
+| audit: rho same-half | 0.554 | 0.554 | **0.554** |
+| audit: rho shuffled scenes | 0.005 | 0.014 | **0.009** |
+| audit: partial rho | speed, #visible | 0.515 | 0.508 | **0.512** |
+
+* diff_s0: rho CI 0.527..0.571; own CI 0.389..0.442; disp - own CI +0.103..+0.159; captured CI 0.742..0.817; defer CI 0.686..0.723; gain by quartile +0.04 / +0.10 / +0.29 / +1.14; dose {"tele": 0.169, "left": 0.426, "right": 0.382, "sides": 0.838, "all": 1.0}; rho by half size {'2': 0.42676071805630367, '4': 0.5166110051874039, '8': 0.5480745488116002}; by scenario cmd_lane_change n=1612 F 1.55 A 1.02 on 0.43; yield_ n=850 F 2.36 A 1.54 on 0.56; lead_brake n=755 F 1.23 A 0.85 on 0.25; ped_stop n=299 F 1.74 A 1.32 on 0.41; none n=1355 F 1.00 A 0.81 on 0.11
+* diff_s1: rho CI 0.524..0.570; own CI 0.367..0.421; disp - own CI +0.124..+0.181; captured CI 0.741..0.817; defer CI 0.680..0.722; gain by quartile +0.04 / +0.08 / +0.24 / +1.14; dose {"tele": 0.152, "left": 0.378, "right": 0.397, "sides": 0.832, "all": 1.0}; rho by half size {'2': 0.42019698809450845, '4': 0.5116709341284179, '8': 0.5462593635418161}; by scenario cmd_lane_change n=1612 F 1.53 A 1.04 on 0.40; yield_ n=850 F 2.23 A 1.46 on 0.52; lead_brake n=755 F 1.28 A 0.90 on 0.27; ped_stop n=299 F 1.59 A 1.29 on 0.40; none n=1355 F 1.01 A 0.82 on 0.11
+
+Constant-velocity reference ADE: 3.69 m.
+
+*Paper (abstract, 10B driving VLA, forward camera, 768 held-out scenes):* rho = +0.33; camera gain +0.58 -> +1.49 m across dispersion quartiles; 30 % camera-on captures 43 % of the benefit; deferral closes 43 % of the oracle risk-coverage gap; tele closes 86 % and two side cameras 34 % of the late-horizon gap.
+

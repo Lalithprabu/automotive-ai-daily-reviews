@@ -1,0 +1,18 @@
+{
+ "static": {
+  "collided": true,
+  "min_gap": -3.793218287526912,
+  "q_mean": 2.191535234451294,
+  "min_a": -9.0
+ },
+ "aci": {
+  "collided": false,
+  "min_gap": 5.183689812059185,
+  "q_mean": 14.403479596788516,
+  "min_a": -9.0
+ },
+ "warm_alpha": 0.1800000000000002,
+ "scene_seed": 9530,
+ "scenes_tried": 31,
+ "scripted": false
+}

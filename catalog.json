@@ -776,7 +776,22 @@
      "folder": "day-89-ecm-itgru", "gif": "day-89-ecm-itgru/assets/ecm_itgru_simulation.gif"},
     {"day": 90, "name": "VelReest", "title": "Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise", "arxiv": "2612.02303",
      "domain": "prediction", "summary": "Why forecasters break on noisy tracks: re-derived velocity, and a 50/50 training fix",
-     "folder": "day-90-vel-reest", "gif": "day-90-vel-reest/assets/vel_reest_simulation.gif"}
+     "folder": "day-90-vel-reest", "gif": "day-90-vel-reest/assets/vel_reest_simulation.gif"},
+    {"day": 91, "name": "GLANCE-LT", "title": "GLANCE-LT: Human Planning-Aware Long-Term Pedestrian Crossing Prediction", "arxiv": "2611.37512",
+     "domain": "prediction", "summary": "Will they cross in 4 s? A cue-prompted VLM fused with geometry",
+     "folder": "day-91-glance-lt", "gif": "day-91-glance-lt/assets/glance_simulation.gif"},
+    {"day": 92, "name": "UniCORN", "title": "UniCORN: Unified 4D Occupancy Forecasting and Reasoning", "arxiv": "2612.05416",
+     "domain": "prediction", "summary": "Forecast the next 2 s and answer questions about it",
+     "folder": "day-92-unicorn", "gif": "day-92-unicorn/assets/unicorn_simulation.gif"},
+    {"day": 93, "name": "EvoGauss", "title": "EvoGauss: Gaussian Evolution World Model for Occupancy Forecasting", "arxiv": "2612.00716",
+     "domain": "prediction", "summary": "Move the scene's Gaussians 3 s ahead and keep every car rigid",
+     "folder": "day-93-evogauss", "gif": "day-93-evogauss/assets/evogauss_simulation.gif"},
+    {"day": 94, "name": "Look or Wait", "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving VLAs", "arxiv": "2612.04672",
+     "domain": "prediction", "summary": "When the planner's futures disagree, switch on more cameras",
+     "folder": "day-94-look-or-wait", "gif": "day-94-look-or-wait/assets/lookorwait_simulation.gif"},
+    {"day": 95, "name": "CS-WAM", "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models", "arxiv": "2612.07204",
+     "domain": "prediction", "summary": "A safety margin that widens online when traffic leaves the training distribution",
+     "folder": "day-95-cs-wam", "gif": "day-95-cs-wam/assets/cswam_simulation.gif"}
   ],
   "legs": [
     {

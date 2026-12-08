@@ -1,0 +1,112 @@
+{
+ "id_nominal": {
+  "collision": 0.02,
+  "violation": 0.14,
+  "min_gap": 13.635117154911825,
+  "intervention": 0.0,
+  "hard_brake": 0.0,
+  "mean_speed": 15.70460315290845,
+  "n_episodes": 800,
+  "coverage_online": null,
+  "sec": 0.37462615966796875
+ },
+ "id_shield_raw": {
+  "collision": 0.00375,
+  "violation": 0.095,
+  "min_gap": 13.771833368962078,
+  "intervention": 0.04113089408417275,
+  "hard_brake": 0.0079375,
+  "mean_speed": 15.685851054656936,
+  "n_episodes": 800,
+  "coverage_online": null,
+  "sec": 13.255974531173706
+ },
+ "id_shield_static": {
+  "collision": 0.0025,
+  "violation": 0.0925,
+  "min_gap": 13.855246994407665,
+  "intervention": 0.07825873900057012,
+  "hard_brake": 0.011541666666666667,
+  "mean_speed": 15.678289626509754,
+  "n_episodes": 800,
+  "coverage_online": 0.889529702970297,
+  "sec": 24.818288326263428
+ },
+ "id_cs_wam": {
+  "collision": 0.0025,
+  "violation": 0.08,
+  "min_gap": 14.215482431531841,
+  "intervention": 0.2103610184021785,
+  "hard_brake": 0.02046875,
+  "mean_speed": 15.493961875749822,
+  "n_episodes": 800,
+  "coverage_online": 0.8993316831683168,
+  "sec": 29.45323610305786
+ },
+ "id_cbf_aci": {
+  "collision": 0.005,
+  "violation": 0.085,
+  "min_gap": 14.039992224275561,
+  "intervention": 0.1595249664976618,
+  "hard_brake": 0.017552083333333333,
+  "mean_speed": 15.51506856913005,
+  "n_episodes": 800,
+  "coverage_online": 0.8994306930693069,
+  "sec": 60.108293533325195
+ },
+ "ood_nominal": {
+  "collision": 0.35375,
+  "violation": 0.5975,
+  "min_gap": 3.9739706856824157,
+  "intervention": 0.0,
+  "hard_brake": 0.0,
+  "mean_speed": 13.72940177821647,
+  "n_episodes": 800,
+  "coverage_online": null,
+  "sec": 0.4159855842590332
+ },
+ "ood_shield_raw": {
+  "collision": 0.0925,
+  "violation": 0.36375,
+  "min_gap": 5.768710430796319,
+  "intervention": 0.3990363510716688,
+  "hard_brake": 0.08282291666666666,
+  "mean_speed": 13.204786628384449,
+  "n_episodes": 800,
+  "coverage_online": null,
+  "sec": 12.716580152511597
+ },
+ "ood_shield_static": {
+  "collision": 0.065,
+  "violation": 0.28875,
+  "min_gap": 6.269032956552703,
+  "intervention": 0.5508295011676003,
+  "hard_brake": 0.09916666666666667,
+  "mean_speed": 13.153135938456739,
+  "n_episodes": 800,
+  "coverage_online": 0.5324628712871287,
+  "sec": 24.348700523376465
+ },
+ "ood_cs_wam": {
+  "collision": 0.01125,
+  "violation": 0.1775,
+  "min_gap": 9.323468137305806,
+  "intervention": 1.5773128774338216,
+  "hard_brake": 0.1746875,
+  "mean_speed": 11.99490214920497,
+  "n_episodes": 800,
+  "coverage_online": 0.8954702970297029,
+  "sec": 28.074527263641357
+ },
+ "ood_cbf_aci": {
+  "collision": 0.015,
+  "violation": 0.2,
+  "min_gap": 8.474916007044882,
+  "intervention": 1.1770596285743113,
+  "hard_brake": 0.13764583333333336,
+  "mean_speed": 12.381273294682932,
+  "n_episodes": 800,
+  "coverage_online": 0.8954950495049505,
+  "sec": 113.67940282821655
+ }
+}

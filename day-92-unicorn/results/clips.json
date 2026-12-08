@@ -1,0 +1,49 @@
+{
+ "mean_iou_2s": {
+  "uni": 43.279784740889326,
+  "base": 45.24534635889193,
+  "per": 6.895511414376717
+ },
+ "questions": [
+  {
+   "t": 0.0,
+   "type": "TE",
+   "question": "In 2.0 s, will there be a pedestrian in the right near zone?",
+   "truth": "no",
+   "model": "no",
+   "p": 0.9330624938011169,
+   "selected_in_zone": 0.1388888888888889,
+   "zone_share": 0.041666666666666664
+  },
+  {
+   "t": 2.5,
+   "type": "SE",
+   "question": "The vehicle now in the rear near zone: moving or stopped in 1.0 s?",
+   "truth": "moving",
+   "model": "stopped",
+   "p": 0.8295726776123047,
+   "selected_in_zone": 0.16666666666666666,
+   "zone_share": 0.041666666666666664
+  },
+  {
+   "t": 5.0,
+   "type": "TC",
+   "question": "The vehicle now in the front-left far zone: closer to us in 0.5 s than now?",
+   "truth": "no",
+   "model": "no",
+   "p": 0.9287306070327759,
+   "selected_in_zone": 0.0,
+   "zone_share": 0.125
+  },
+  {
+   "t": 7.5,
+   "type": "BEH",
+   "question": "The vehicle now in the rear-left near zone, next 2 s: straight / turn / stop / stationary?",
+   "truth": "turn",
+   "model": "straight",
+   "p": 0.49345993995666504,
+   "selected_in_zone": 0.1388888888888889,
+   "zone_share": 0.041666666666666664
+  }
+ ]
+}

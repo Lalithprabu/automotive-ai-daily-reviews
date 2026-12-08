@@ -1,0 +1,17 @@
+{
+ "kkt": {
+  "shield_median_ms": 0.06798000003982452,
+  "shield_p99_ms": 0.1460545600230033,
+  "full_median_ms": 2.8491495000935174,
+  "full_p99_ms": 5.022135459860235
+ },
+ "cbf": {
+  "shield_median_ms": 0.4662795000740516,
+  "shield_p99_ms": 11.954848689945264,
+  "full_median_ms": 3.285973000060949,
+  "full_p99_ms": 14.897735519905375
+ },
+ "p99_ratio_shield_cbf_over_kkt": 81.85193730385686,
+ "p99_ratio_full_cbf_over_kkt": 2.9664145140999394,
+ "params": 59201
+}
