@@ -1,0 +1,11 @@
+{
+ "episode": 26,
+ "tried": 14,
+ "true_order": "B first",
+ "frames": 34,
+ "base_missing": 9,
+ "pamr_missing": 3,
+ "base_top_wrong": 11,
+ "pamr_top_wrong": 11,
+ "desc": "A (northbound, left turn) vs B (eastbound, straight); free-flow arrival gap +0.86 s; truth: B first"
+}
