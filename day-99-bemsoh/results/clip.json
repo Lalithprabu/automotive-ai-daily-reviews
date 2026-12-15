@@ -1,0 +1,30 @@
+{
+ "test": {
+  "cell": 178,
+  "condition": "3.0C fast charge, 27 degC ambient",
+  "windows": 203,
+  "eol_cycle": 1213,
+  "mae_bem": 1.012624527176319,
+  "mae_lstm": 1.8418713274957805,
+  "picp_raw": 0.9408866995073891,
+  "picp_cal": 0.9310344827586207,
+  "mpiw_raw": 4.196606292217589,
+  "mpiw_cal": 4.271932222014404,
+  "epi_med": 0.8964030383912023,
+  "alea_med": 0.8282242659421908
+ },
+ "shift": {
+  "cell": 0,
+  "condition": "7.4C fast charge, 8 degC ambient",
+  "windows": 101,
+  "eol_cycle": 601,
+  "mae_bem": 11.534040203779051,
+  "mae_lstm": 3.124188567889799,
+  "picp_raw": 0.24752475247524752,
+  "picp_cal": 0.13861386138613863,
+  "mpiw_raw": 13.502805263151153,
+  "mpiw_cal": 13.80860972264715,
+  "epi_med": 2.7979538060459745,
+  "alea_med": 2.714099131899666
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "sets": {
+  "id": {
+   "real/none": {
+    "success": 1.0,
+    "success_seeds": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.00016002659872,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.399642255072417
+   },
+   "real/both": {
+    "success": 0.9979999999999999,
+    "success_seeds": [
+     1.0,
+     0.996,
+     0.998
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.002,
+    "contingency_rate": 0.019625000000000004,
+    "episodes_with_contingency": 0.14400000000000002,
+    "progress_ratio": 0.9996280356014079,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.63746367542983
+   },
+   "aug/none": {
+    "success": 1.0,
+    "success_seeds": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0004059841969946,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.434152690439992
+   },
+   "aug/contrast": {
+    "success": 1.0,
+    "success_seeds": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0003976885603298,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.456753443194222
+   },
+   "aug/recon": {
+    "success": 0.9993333333333334,
+    "success_seeds": [
+     1.0,
+     1.0,
+     0.998
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0006666666666666666,
+    "contingency_rate": 0.007208333333333333,
+    "episodes_with_contingency": 0.05066666666666667,
+    "progress_ratio": 1.0003116642844967,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.541658724837808
+   },
+   "aug/both": {
+    "success": 0.9906666666666667,
+    "success_seeds": [
+     0.98,
+     0.998,
+     0.994
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0013333333333333333,
+    "slow": 0.009333333333333332,
+    "contingency_rate": 0.010333333333333335,
+    "episodes_with_contingency": 0.06733333333333333,
+    "progress_ratio": 1.000275148131563,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 11.541658724837808
+   },
+   "expert": {
+    "success": 1.0,
+    "coll": 0.0,
+    "stop": 0.0,
+    "progress": 187.70340999631773,
+    "cut": 0.252
+   }
+  },
+  "adv": {
+   "real/none": {
+    "success": 0.9579999999999999,
+    "success_seeds": [
+     0.924,
+     0.972,
+     0.978
+    ],
+    "coll": 0.042,
+    "unnec_stop": 0.0,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.002324890041173,
+    "coll_cutin": 0.10657430690063031,
+    "min_gap_p5": 0.21174544218151028
+   },
+   "real/both": {
+    "success": 0.8426666666666667,
+    "success_seeds": [
+     0.776,
+     0.778,
+     0.974
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.15733333333333335,
+    "slow": 0.09600000000000002,
+    "contingency_rate": 0.18145833333333336,
+    "episodes_with_contingency": 0.40599999999999997,
+    "progress_ratio": 1.0000341109563167,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 1.7631373711613847
+   },
+   "aug/none": {
+    "success": 0.9966666666666667,
+    "success_seeds": [
+     0.998,
+     0.994,
+     0.998
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0033333333333333335,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0009497393382554,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 1.8041947669824114
+   },
+   "aug/contrast": {
+    "success": 0.9966666666666667,
+    "success_seeds": [
+     0.998,
+     0.994,
+     0.998
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0033333333333333335,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0009570961768974,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 1.8041947669824114
+   },
+   "aug/recon": {
+    "success": 0.9213333333333334,
+    "success_seeds": [
+     1.0,
+     0.786,
+     0.978
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.078,
+    "slow": 0.054,
+    "contingency_rate": 0.11175000000000002,
+    "episodes_with_contingency": 0.4046666666666667,
+    "progress_ratio": 1.000977183322952,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 1.836894187807716
+   },
+   "aug/both": {
+    "success": 0.9173333333333332,
+    "success_seeds": [
+     1.0,
+     0.788,
+     0.964
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.082,
+    "slow": 0.055333333333333325,
+    "contingency_rate": 0.11304166666666667,
+    "episodes_with_contingency": 0.4126666666666667,
+    "progress_ratio": 1.000872621680873,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 1.836894187807716
+   },
+   "expert": {
+    "success": 1.0,
+    "coll": 0.0,
+    "stop": 0.0,
+    "progress": 166.6514744553353,
+    "cut": 0.402
+   }
+  },
+  "ood_brake": {
+   "real/none": {
+    "success": 0.31666666666666665,
+    "success_seeds": [
+     0.368,
+     0.298,
+     0.284
+    ],
+    "coll": 0.6833333333333332,
+    "unnec_stop": 0.004,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0852364171485378,
+    "coll_cutin": 0.4918917737564472,
+    "min_gap_p5": -29.935144611900473
+   },
+   "real/both": {
+    "success": 0.5219999999999999,
+    "success_seeds": [
+     0.54,
+     0.578,
+     0.448
+    ],
+    "coll": 0.43533333333333335,
+    "unnec_stop": 0.06733333333333334,
+    "slow": 0.014666666666666666,
+    "contingency_rate": 0.3154166666666667,
+    "episodes_with_contingency": 0.9500000000000001,
+    "progress_ratio": 1.0237212149155506,
+    "coll_cutin": 0.1079241192411924,
+    "min_gap_p5": -18.92350205309467
+   },
+   "aug/none": {
+    "success": 0.38799999999999996,
+    "success_seeds": [
+     0.39,
+     0.366,
+     0.408
+    ],
+    "coll": 0.6086666666666667,
+    "unnec_stop": 0.007333333333333333,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 1.0744252909209042,
+    "coll_cutin": 0.2974036191974823,
+    "min_gap_p5": -30.203508392600103
+   },
+   "aug/contrast": {
+    "success": 0.3873333333333333,
+    "success_seeds": [
+     0.39,
+     0.362,
+     0.41
+    ],
+    "coll": 0.6093333333333333,
+    "unnec_stop": 0.008,
+    "slow": 0.0,
+    "contingency_rate": 0.0025,
+    "episodes_with_contingency": 0.023999999999999997,
+    "progress_ratio": 1.0741211124984469,
+    "coll_cutin": 0.3028236733980243,
+    "min_gap_p5": -30.188880556903612
+   },
+   "aug/recon": {
+    "success": 0.44533333333333336,
+    "success_seeds": [
+     0.424,
+     0.444,
+     0.468
+    ],
+    "coll": 0.5313333333333333,
+    "unnec_stop": 0.030666666666666665,
+    "slow": 0.006000000000000001,
+    "contingency_rate": 0.19491666666666665,
+    "episodes_with_contingency": 0.7919999999999999,
+    "progress_ratio": 1.0523614400792052,
+    "coll_cutin": 0.10569105691056911,
+    "min_gap_p5": -23.252029198939557
+   },
+   "aug/both": {
+    "success": 0.448,
+    "success_seeds": [
+     0.432,
+     0.444,
+     0.468
+    ],
+    "coll": 0.528,
+    "unnec_stop": 0.032,
+    "slow": 0.006000000000000001,
+    "contingency_rate": 0.19795833333333332,
+    "episodes_with_contingency": 0.7933333333333333,
+    "progress_ratio": 1.051369602657654,
+    "coll_cutin": 0.1047877145438121,
+    "min_gap_p5": -23.217306484375047
+   },
+   "expert": {
+    "success": 1.0,
+    "coll": 0.0,
+    "stop": 0.042,
+    "progress": 147.9367478270044,
+    "cut": 0.252
+   }
+  },
+  "ood_fast": {
+   "real/none": {
+    "success": 1.0,
+    "success_seeds": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.0,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 0.999169999510448,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 18.7655977215804
+   },
+   "real/both": {
+    "success": 0.9279999999999999,
+    "success_seeds": [
+     0.992,
+     0.982,
+     0.81
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.008666666666666668,
+    "slow": 0.072,
+    "contingency_rate": 0.09895833333333333,
+    "episodes_with_contingency": 0.34933333333333333,
+    "progress_ratio": 0.9938437560408354,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 20.11834261777149
+   },
+   "aug/none": {
+    "success": 0.9806666666666667,
+    "success_seeds": [
+     0.982,
+     0.96,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.01933333333333333,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 0.9963491075320411,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 18.660915663596025
+   },
+   "aug/contrast": {
+    "success": 0.9806666666666667,
+    "success_seeds": [
+     0.984,
+     0.958,
+     1.0
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0,
+    "slow": 0.019333333333333334,
+    "contingency_rate": 0.0,
+    "episodes_with_contingency": 0.0,
+    "progress_ratio": 0.9965230561987272,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 18.96463309423394
+   },
+   "aug/recon": {
+    "success": 0.9106666666666667,
+    "success_seeds": [
+     0.996,
+     0.744,
+     0.992
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.0026666666666666666,
+    "slow": 0.08933333333333333,
+    "contingency_rate": 0.0855,
+    "episodes_with_contingency": 0.33,
+    "progress_ratio": 0.9832354013927604,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 19.62424430970219
+   },
+   "aug/both": {
+    "success": 0.8913333333333333,
+    "success_seeds": [
+     0.982,
+     0.728,
+     0.964
+    ],
+    "coll": 0.0,
+    "unnec_stop": 0.005333333333333333,
+    "slow": 0.10866666666666668,
+    "contingency_rate": 0.10020833333333333,
+    "episodes_with_contingency": 0.42533333333333334,
+    "progress_ratio": 0.980805975499444,
+    "coll_cutin": 0.0,
+    "min_gap_p5": 20.255785946290626
+   },
+   "expert": {
+    "success": 1.0,
+    "coll": 0.0,
+    "stop": 0.0,
+    "progress": 268.07956298161866,
+    "cut": 0.338
+   }
+  }
+ },
+ "overall": {
+  "real/none": {
+   "success": 0.8186666666666667,
+   "coll": 0.18133333333333332,
+   "unnec_stop": 0.001,
+   "slow": 0.0,
+   "success_seeds": [
+    0.823,
+    0.8175,
+    0.8155
+   ]
+  },
+  "real/both": {
+   "success": 0.8226666666666665,
+   "coll": 0.10883333333333334,
+   "unnec_stop": 0.058333333333333334,
+   "slow": 0.04616666666666667,
+   "success_seeds": [
+    0.827,
+    0.8334999999999999,
+    0.8075
+   ]
+  },
+  "aug/none": {
+   "success": 0.8413333333333333,
+   "coll": 0.15216666666666667,
+   "unnec_stop": 0.0018333333333333333,
+   "slow": 0.005666666666666666,
+   "success_seeds": [
+    0.8425,
+    0.83,
+    0.8515
+   ]
+  },
+  "aug/contrast": {
+   "success": 0.8411666666666666,
+   "coll": 0.15233333333333332,
+   "unnec_stop": 0.002,
+   "slow": 0.005666666666666667,
+   "success_seeds": [
+    0.843,
+    0.8285,
+    0.852
+   ]
+  },
+  "aug/recon": {
+   "success": 0.8191666666666668,
+   "coll": 0.13283333333333333,
+   "unnec_stop": 0.02783333333333333,
+   "slow": 0.0375,
+   "success_seeds": [
+    0.855,
+    0.7435,
+    0.859
+   ]
+  },
+  "aug/both": {
+   "success": 0.8118333333333333,
+   "coll": 0.132,
+   "unnec_stop": 0.030166666666666668,
+   "slow": 0.044833333333333336,
+   "success_seeds": [
+    0.8485,
+    0.7395,
+    0.8475
+   ]
+  }
+ },
+ "latency_ms": 1.0062003135681152,
+ "val": {
+  "real": {
+   "val_real": {
+    "min_joint_ade": 0.11109078427155812,
+    "top1_joint_ade": 0.19090033570925394,
+    "top1_ego_ade": 0.1268816590309143,
+    "min_ego_ade": 0.08393085251251857,
+    "top1_first_acc_err": 0.07443851729234059
+   },
+   "val_cf": {
+    "min_joint_ade": 0.370404710372289,
+    "top1_joint_ade": 0.5040918191274008,
+    "top1_ego_ade": 1.1528549989064534,
+    "min_ego_ade": 0.7401237885157267,
+    "top1_first_acc_err": 0.6127986907958984
+   }
+  },
+  "aug": {
+   "val_real": {
+    "min_joint_ade": 0.1028806318839391,
+    "top1_joint_ade": 0.19219553967316946,
+    "top1_ego_ade": 0.1418945292631785,
+    "min_ego_ade": 0.08286712567011516,
+    "top1_first_acc_err": 0.07897516588370006
+   },
+   "val_cf": {
+    "min_joint_ade": 0.10385323315858841,
+    "top1_joint_ade": 0.25651631752649945,
+    "top1_ego_ade": 0.4104173282782237,
+    "min_ego_ade": 0.10412182907263438,
+    "top1_first_acc_err": 0.09716322521368663
+   }
+  }
+ },
+ "params": {
+  "pred": 421846,
+  "contrast": 233856,
+  "ae": 35720
+ }
+}

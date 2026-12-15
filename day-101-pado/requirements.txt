@@ -1,0 +1,8 @@
+torch>=2.2
+numpy
+scipy
+opencv-python-headless
+matplotlib
+imageio
+imageio-ffmpeg
+pytest

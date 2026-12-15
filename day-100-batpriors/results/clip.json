@@ -1,0 +1,112 @@
+{
+ "scene1": {
+  "test_index": 14,
+  "kind": "slow_lead",
+  "feasible": [
+   "left-accel",
+   "left-cruise",
+   "left-decel",
+   "keep-cruise",
+   "keep-decel",
+   "right-accel",
+   "right-cruise",
+   "right-decel"
+  ],
+  "demo_behaviour": "keep-cruise",
+  "bat_behaviour": "keep-cruise",
+  "pdms": {
+   "bat": 0.9240524768829346,
+   "regress": 0.37557299931844074,
+   "anchors": 0.929133137067159,
+   "demo": 0.9224209388097128
+  },
+  "subs_bat": {
+   "nc": 1.0,
+   "dac": 1.0,
+   "ttc": 1.0,
+   "comf": 1.0,
+   "ep": 0.8177259564399719,
+   "pdms": 0.9240524768829346
+  },
+  "subs_reg": {
+   "nc": 1.0,
+   "dac": 1.0,
+   "ttc": 0.0,
+   "comf": 0.0,
+   "ep": 0.9013752341270447,
+   "pdms": 0.37557299931844074
+  }
+ },
+ "scene2": {
+  "test_index": 8,
+  "kind": "closure",
+  "feasible": [
+   "left-accel",
+   "left-cruise",
+   "left-decel",
+   "keep-accel",
+   "keep-cruise",
+   "keep-decel",
+   "right-accel",
+   "right-cruise",
+   "right-decel"
+  ],
+  "demo_behaviour": "keep-accel",
+  "bat_behaviour": "keep-accel",
+  "pdms": {
+   "bat": 0.9953513940175375,
+   "regress": 0.9700306256612142,
+   "anchors": 1.0,
+   "demo": 1.0
+  },
+  "subs_bat": {
+   "nc": 1.0,
+   "dac": 1.0,
+   "ttc": 1.0,
+   "comf": 1.0,
+   "ep": 0.9888433814048767,
+   "pdms": 0.9953513940175375
+  },
+  "subs_reg": {
+   "nc": 1.0,
+   "dac": 1.0,
+   "ttc": 1.0,
+   "comf": 1.0,
+   "ep": 0.928073525428772,
+   "pdms": 0.9700306256612142
+  }
+ },
+ "scene3": {
+  "test_index": 9,
+  "kind": "stopped",
+  "feasible": [
+   "left-cruise",
+   "left-decel",
+   "keep-decel"
+  ],
+  "demo_behaviour": "left-cruise",
+  "bat_behaviour": "right-cruise",
+  "pdms": {
+   "bat": 0.0,
+   "regress": 1.0,
+   "anchors": 0.5833333333333334,
+   "demo": 1.0
+  },
+  "subs_bat": {
+   "nc": 0.0,
+   "dac": 1.0,
+   "ttc": 0.0,
+   "comf": 1.0,
+   "ep": 0.9983934164047241,
+   "pdms": 0.0
+  },
+  "subs_reg": {
+   "nc": 1.0,
+   "dac": 1.0,
+   "ttc": 1.0,
+   "comf": 1.0,
+   "ep": 1.0,
+   "pdms": 1.0
+  }
+ }
+}

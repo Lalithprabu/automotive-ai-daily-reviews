@@ -1,0 +1,24 @@
+{
+ "frames": 105,
+ "q_obj": 1.216166615486145,
+ "q_scene": 1.7627485990524292,
+ "frames_ok_object": 62,
+ "frames_ok_scene": 99,
+ "per_weather": {
+  "clear": {
+   "object": 0.7714285714285715,
+   "scene": 1.0
+  },
+  "rain": {
+   "object": 0.42857142857142855,
+   "scene": 0.9142857142857143
+  },
+  "fog": {
+   "object": 0.5714285714285714,
+   "scene": 0.9142857142857143
+  }
+ },
+ "median_area_object": 3.4434802532196045,
+ "median_area_scene": 4.963714599609375,
+ "median_area_scene_unscaled": 5.470126152038574
+}

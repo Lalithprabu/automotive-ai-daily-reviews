@@ -1,0 +1,47 @@
+{
+ "adv": {
+  "episode": 1,
+  "base": {
+   "coll": false,
+   "cut": true,
+   "min_gap": 0.8761064405344996
+  },
+  "full": {
+   "coll": false,
+   "cut": false,
+   "min_gap": 39.56345771566508,
+   "contingency_replans": 1
+  },
+  "expert_min_gap": 5.39055954992773
+ },
+ "ood_brake": {
+  "episode": 0,
+  "base": {
+   "coll": true,
+   "cut": false,
+   "min_gap": -29.363476690755817
+  },
+  "full": {
+   "coll": true,
+   "cut": false,
+   "min_gap": -35.60093401944289,
+   "contingency_replans": 4
+  },
+  "expert_min_gap": 3.209855989770034
+ },
+ "ood_fast": {
+  "episode": 0,
+  "base": {
+   "coll": false,
+   "cut": true,
+   "min_gap": 29.21104244413101
+  },
+  "full": {
+   "coll": false,
+   "cut": true,
+   "min_gap": 26.65849545778957,
+   "contingency_replans": 0
+  },
+  "expert_min_gap": 30.416263535640326
+ }
+}

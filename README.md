@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="Automotive AI Daily Reviews" width="100%"></p>
 
 <p align="center">
-  <img alt="papers" src="https://img.shields.io/badge/papers%20rebuilt-84-ffb020?style=for-the-badge">
-  <img alt="latest" src="https://img.shields.io/badge/latest-Day%2086-4cc9f0?style=for-the-badge">
-  <img alt="simulations" src="https://img.shields.io/badge/simulations-81-3ddc84?style=for-the-badge">
+  <img alt="papers" src="https://img.shields.io/badge/papers%20rebuilt-97-ffb020?style=for-the-badge">
+  <img alt="latest" src="https://img.shields.io/badge/latest-Day%20101-4cc9f0?style=for-the-badge">
+  <img alt="simulations" src="https://img.shields.io/badge/simulations-94-3ddc84?style=for-the-badge">
   <img alt="pytorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
 </p>
@@ -40,14 +40,14 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="day-86-octr2a/"><img src="day-86-octr2a/assets/octr2a_simulation.gif" width="100%" alt="OCTR2A simulation"></a><br><b>Day 86 · OCTR2A</b><br><sub>Two roadside cameras -> BEV tracks -> forecasts</sub></td>
-    <td align="center" width="33%"><a href="day-85-promocoop/"><img src="day-85-promocoop/assets/promocoop_simulation.gif" width="100%" alt="ProMo-CoOp simulation"></a><br><b>Day 85 · ProMo-CoOp</b><br><sub>Trajectory forecasts that obey red lights</sub></td>
-    <td align="center" width="33%"><a href="day-84-geotex/"><img src="day-84-geotex/assets/geotex_simulation.gif" width="100%" alt="GeoTex simulation"></a><br><b>Day 84 · GeoTex</b><br><sub>Forecasting the 3D voxel world around the car</sub></td>
+    <td align="center" width="33%"><a href="day-101-pado/"><img src="day-101-pado/assets/pado_simulation.gif" width="100%" alt="PaDO simulation"></a><br><b>Day 101 · PaDO</b><br><sub>Boxes and voxels that talk; pedestrians gain most</sub></td>
+    <td align="center" width="33%"><a href="day-100-batpriors/"><img src="day-100-batpriors/assets/batpriors_simulation.gif" width="100%" alt="BATPriors simulation"></a><br><b>Day 100 · BATPriors</b><br><sub>Nine behaviour plans from one demo; picking is the hard part</sub></td>
+    <td align="center" width="33%"><a href="day-99-bemsoh/"><img src="day-99-bemsoh/assets/bemsoh_simulation.gif" width="100%" alt="BEM-SOH simulation"></a><br><b>Day 99 · BEM-SOH</b><br><sub>Battery SOH with an error bar; it breaks when cold</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="day-83-obsbridge/"><img src="day-83-obsbridge/assets/obsbridge_simulation.gif" width="100%" alt="ObsBridge simulation"></a><br><b>Day 83 · ObsBridge</b><br><sub>Forecasting pedestrians from broken tracks</sub></td>
-    <td align="center" width="33%"><a href="day-82-radarosv/"><img src="day-82-radarosv/assets/radarosv_simulation.gif" width="100%" alt="RadarOSV simulation"></a><br><b>Day 82 · RadarOSV</b><br><sub>Second radar fixes speed aliasing</sub></td>
-    <td align="center" width="33%"><a href="day-81-v2x-noisytraj/"><img src="day-81-v2x-noisytraj/assets/noisytraj_simulation.gif" width="100%" alt="NoisyV2X simulation"></a><br><b>Day 81 · NoisyV2X</b><br><sub>Denoise the input, or retrain on noisy data?</sub></td>
+    <td align="center" width="33%"><a href="day-98-oodjpp/"><img src="day-98-oodjpp/assets/oodjpp_simulation.gif" width="100%" alt="OOD-JPP simulation"></a><br><b>Day 98 · OOD-JPP</b><br><sub>Counterfactual cut-ins in training plus a filter that brakes when no candidate looks real</sub></td>
+    <td align="center" width="33%"><a href="day-97-scenecp/"><img src="day-97-scenecp/assets/scenecp_simulation.gif" width="100%" alt="SceneCP simulation"></a><br><b>Day 97 · SceneCP</b><br><sub>Boxes grown so 90 % of the objects fit in 90 % of scenes, not just on average</sub></td>
+    <td align="center" width="33%"><a href="day-95-cs-wam/"><img src="day-95-cs-wam/assets/cswam_simulation.gif" width="100%" alt="CS-WAM simulation"></a><br><b>Day 95 · CS-WAM</b><br><sub>A safety margin that widens online when traffic leaves the training distribution</sub></td>
   </tr>
 </table>
 
@@ -55,19 +55,21 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 | Domain | What it covers | Papers |
 |---|---|---|
-| 👁️ [Perception](#-perception) | Cameras, radar, LiDAR, depth, HD maps and 3D occupancy | 14 |
-| 🔮 [Prediction & forecasting](#-prediction--forecasting) | Trajectories, intentions and future occupancy of other road users | 28 |
-| 🧭 [Planning & end-to-end driving](#-planning--end-to-end-driving) | World models and planners that decide where the car goes | 18 |
+| 👁️ [Perception](#-perception) | Cameras, radar, LiDAR, depth, HD maps and 3D occupancy | 16 |
+| 🔮 [Prediction & forecasting](#-prediction--forecasting) | Trajectories, intentions and future occupancy of other road users | 37 |
+| 🧭 [Planning & end-to-end driving](#-planning--end-to-end-driving) | World models and planners that decide where the car goes | 19 |
 | 📡 [V2X & cooperative driving](#-v2x--cooperative-driving) | Cars and roadside units sharing what they see, despite delay and loss | 12 |
-| 🔋 [EV battery & vehicle health](#-ev-battery--vehicle-health) | Degradation, remaining useful life and health monitoring | 4 |
+| 🔋 [EV battery & vehicle health](#-ev-battery--vehicle-health) | Degradation, remaining useful life and health monitoring | 5 |
 | 🛡️ [Safety, risk & uncertainty](#-safety-risk--uncertainty) | Risk fields, calibrated uncertainty and safety-critical scenarios | 8 |
 
 ### 👁️ Perception
 
-<details><summary><b>14 papers</b>: Cameras, radar, LiDAR, depth, HD maps and 3D occupancy</summary>
+<details><summary><b>16 papers</b>: Cameras, radar, LiDAR, depth, HD maps and 3D occupancy</summary>
 
 | Day | Paper | In one line | arXiv | Demo |
 |---|---|---|---|---|
+| 101 | [**PaDO**](day-101-pado/) · PaDO: detection and occupancy queries for 3D panoptic occupancy | Boxes and voxels that talk; pedestrians gain most | [2612.16394](https://arxiv.org/abs/2612.16394) | [▶ GIF](day-101-pado/assets/pado_simulation.gif) |
+| 97 | [**SceneCP**](day-97-scenecp/) · Scene-Level Conformal Guarantees for BEV Object Detection | Boxes grown so 90 % of the objects fit in 90 % of scenes, not just on average | [2612.12332](https://arxiv.org/abs/2612.12332) | [▶ GIF](day-97-scenecp/assets/scenecp_simulation.gif) |
 | 82 | [**RadarOSV**](day-82-radarosv/) · RadarOSV: Unified Scene and Motion Perception from mmWave Radars | Second radar fixes speed aliasing | [2611.30078](https://arxiv.org/abs/2611.30078) | [▶ GIF](day-82-radarosv/assets/radarosv_simulation.gif) |
 | 79 | [**TriModalWM**](day-79-perception-trimodalwm/) · Tri-Modal Driving World Model in Adverse Weather | Forecast camera, thermal and LiDAR as one video | [2611.22669](https://arxiv.org/abs/2611.22669) | [▶ GIF](day-79-perception-trimodalwm/assets/trimodal_simulation.gif) |
 | 69 | [**RaMOD**](day-69-ramod/) · Moving-Object Detection from Raw mmWave Radar | Finds what's moving in raw radar, even in rain | [2611.13271](https://arxiv.org/abs/2611.13271) | [▶ GIF](day-69-ramod/assets/ramod_simulation.gif) |
@@ -87,10 +89,19 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 ### 🔮 Prediction & forecasting
 
-<details open><summary><b>28 papers</b>: Trajectories, intentions and future occupancy of other road users</summary>
+<details open><summary><b>37 papers</b>: Trajectories, intentions and future occupancy of other road users</summary>
 
 | Day | Paper | In one line | arXiv | Demo |
 |---|---|---|---|---|
+| 98 | [**OOD-JPP**](day-98-oodjpp/) · OOD-Aware Joint Prediction and Planning (contrastive + reconstruction filtering) | Counterfactual cut-ins in training plus a filter that brakes when no candidate looks real | [2612.15629](https://arxiv.org/abs/2612.15629) | [▶ GIF](day-98-oodjpp/assets/oodjpp_simulation.gif) |
+| 95 | [**CS-WAM**](day-95-cs-wam/) · CS-WAM: Conformal Safety-Shielded Latent World-Action Models | A safety margin that widens online when traffic leaves the training distribution | [2612.07204](https://arxiv.org/abs/2612.07204) | [▶ GIF](day-95-cs-wam/assets/cswam_simulation.gif) |
+| 94 | [**Look or Wait**](day-94-look-or-wait/) · Look or Wait: Dispersion-Gated Sensor Acquisition for Driving VLAs | When the planner's futures disagree, switch on more cameras | [2612.04672](https://arxiv.org/abs/2612.04672) | [▶ GIF](day-94-look-or-wait/assets/lookorwait_simulation.gif) |
+| 93 | [**EvoGauss**](day-93-evogauss/) · EvoGauss: Gaussian Evolution World Model for Occupancy Forecasting | Move the scene's Gaussians 3 s ahead and keep every car rigid | [2612.00716](https://arxiv.org/abs/2612.00716) | [▶ GIF](day-93-evogauss/assets/evogauss_simulation.gif) |
+| 92 | [**UniCORN**](day-92-unicorn/) · UniCORN: Unified 4D Occupancy Forecasting and Reasoning | Forecast the next 2 s and answer questions about it | [2612.05416](https://arxiv.org/abs/2612.05416) | [▶ GIF](day-92-unicorn/assets/unicorn_simulation.gif) |
+| 91 | [**GLANCE-LT**](day-91-glance-lt/) · GLANCE-LT: Human Planning-Aware Long-Term Pedestrian Crossing Prediction | Will they cross in 4 s? A cue-prompted VLM fused with geometry | [2611.37512](https://arxiv.org/abs/2611.37512) | [▶ GIF](day-91-glance-lt/assets/glance_simulation.gif) |
+| 90 | [**VelReest**](day-90-vel-reest/) · Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise | Why forecasters break on noisy tracks: re-derived velocity, and a 50/50 training fix | [2612.02303](https://arxiv.org/abs/2612.02303) | [▶ GIF](day-90-vel-reest/assets/vel_reest_simulation.gif) |
+| 89 | [**ECM-iTGRU**](day-89-ecm-itgru/) · Adaptive Physics-Guided Li-ion Battery Temperature Forecasting | Battery temperature 5 min ahead, adapting to each aged cell | [2611.41213](https://arxiv.org/abs/2611.41213) | [▶ GIF](day-89-ecm-itgru/assets/ecm_itgru_simulation.gif) |
+| 88 | [**PC-NODE**](day-88-pcnode/) · Physics-Constrained Neural ODEs from Entry/Exit Times | Every car's path from two camera timestamps | [2611.30577](https://arxiv.org/abs/2611.30577) | [▶ GIF](day-88-pcnode/assets/pcnode_simulation.gif) |
 | 86 | [**OCTR2A**](day-86-octr2a/) · RGB-to-BEV Trajectory Projection and Forecasting at Intersections | Two roadside cameras -> BEV tracks -> forecasts | [2611.24352](https://arxiv.org/abs/2611.24352) | [▶ GIF](day-86-octr2a/assets/octr2a_simulation.gif) |
 | 85 | [**ProMo-CoOp**](day-85-promocoop/) · Trajectory Prediction via Probabilistic Modes and Constrained Optimization | Trajectory forecasts that obey red lights | [2611.28720](https://arxiv.org/abs/2611.28720) | [▶ GIF](day-85-promocoop/assets/promocoop_simulation.gif) |
 | 84 | [**GeoTex**](day-84-geotex/) · Geometry-as-Texture 4D Occupancy Forecasting | Forecasting the 3D voxel world around the car | [2611.33693](https://arxiv.org/abs/2611.33693) | [▶ GIF](day-84-geotex/assets/geotex_simulation.gif) |
@@ -124,10 +135,11 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 ### 🧭 Planning & end-to-end driving
 
-<details><summary><b>18 papers</b>: World models and planners that decide where the car goes</summary>
+<details><summary><b>19 papers</b>: World models and planners that decide where the car goes</summary>
 
 | Day | Paper | In one line | arXiv | Demo |
 |---|---|---|---|---|
+| 100 | [**BATPriors**](day-100-batpriors/) · BATPriors: behaviour-aware trajectory priors for end-to-end planning | Nine behaviour plans from one demo; picking is the hard part | [2612.13257](https://arxiv.org/abs/2612.13257) | [▶ GIF](day-100-batpriors/assets/batpriors_simulation.gif) |
 | 80 | [**GGDriver**](day-80-planning-ggdriver/) · Glance at What Is Shared, Gaze at What Differs | Each candidate path reads its own camera patches | [2611.27330](https://arxiv.org/abs/2611.27330) | [▶ GIF](day-80-planning-ggdriver/assets/ggdriver_simulation.gif) |
 | 71 | [**ForeseeDrive**](day-71-foreseedrive/) · Future-Token Conditioning for Anticipatory Driving | Gives the planner a forecast so it reacts early | [2611.14286](https://arxiv.org/abs/2611.14286) | [▶ GIF](day-71-foreseedrive/assets/foresee_simulation.gif) |
 | 68 | [**LOWP**](day-68-lowp/) · Look Only Where You Plan | Reads the cameras only where the car will drive | [2611.10264](https://arxiv.org/abs/2611.10264) | [▶ GIF](day-68-lowp/assets/lowp_simulation.gif) |
@@ -172,10 +184,11 @@ Every day I pick a fresh automotive machine-learning paper (ADAS perception, mot
 
 ### 🔋 EV battery & vehicle health
 
-<details><summary><b>4 papers</b>: Degradation, remaining useful life and health monitoring</summary>
+<details><summary><b>5 papers</b>: Degradation, remaining useful life and health monitoring</summary>
 
 | Day | Paper | In one line | arXiv | Demo |
 |---|---|---|---|---|
+| 99 | [**BEM-SOH**](day-99-bemsoh/) · BEM-SOH: battery health estimation with evidential uncertainty (bidirectional Mamba) | Battery SOH with an error bar; it breaks when cold | [2612.17076](https://arxiv.org/abs/2612.17076) | [▶ GIF](day-99-bemsoh/assets/bemsoh_simulation.gif) |
 | 77 | [**DecayFormer**](day-77-battery-decayformer/) · Hybrid SSM-Attention for Battery Degradation Trajectories | A battery's whole life from its first 100 cycles | [2611.19116](https://arxiv.org/abs/2611.19116) | [▶ GIF](day-77-battery-decayformer/assets/decayformer_simulation.gif) |
 | 70 | [**FlowBatt**](day-70-flowbatt/) · Flow Matching for Battery Degradation Prediction | Forecasts a battery's ageing curve with uncertainty | [2611.03150](https://arxiv.org/abs/2611.03150) | [▶ GIF](day-70-flowbatt/assets/flowbatt_simulation.gif) |
 | 53 | [**CWT-RUL**](day-53-cwt-rul/) · Early-Cycle Battery Life from Wavelet Scalograms | Predicts battery lifetime from its first cycles | [2610.34159](https://arxiv.org/abs/2610.34159) | [▶ GIF](day-53-cwt-rul/assets/cwt_rul_simulation.gif) |
@@ -224,7 +237,7 @@ Every `day-NN-*/` folder is self-contained:
 
 ```bash
 git clone https://github.com/Lalithprabu/automotive-ai-daily-reviews.git
-cd automotive-ai-daily-reviews/day-86-octr2a
+cd automotive-ai-daily-reviews/day-101-pado
 pip install -r requirements.txt
 pytest tests/ -v        # unit tests
 python train.py         # trains on synthetic data (see the folder README for flags)
@@ -240,7 +253,7 @@ automotive-ai-daily-reviews/
 ├── README.md              ← you are here (generated by tools/build_readme.py)
 ├── catalog.json           ← one entry per day: the single source of truth
 ├── daily-series-log.md    ← full chronological log (generated)
-├── day-01-sv-wam/ … day-86-octr2a/   ← one self-contained folder per paper
+├── day-01-sv-wam/ … day-101-pado/   ← one self-contained folder per paper
 ├── road-trip/             ← weekly recap carousels, videos and overview images
 ├── assets/                ← banner
 ├── docs/PROVENANCE.md     ← how earlier days were sourced and rebuilt

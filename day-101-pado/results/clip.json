@@ -1,0 +1,24 @@
+{
+ "scenes": [
+  {
+   "index": 9,
+   "label": "first scene with tight parked cars + a pedestrian group",
+   "note": "rule: first such test scene",
+   "pq0": 0.3444444444444445
+  },
+  {
+   "index": 310,
+   "label": "random test scene",
+   "note": "rule: numpy rng(101)",
+   "pq0": 0.8390036031042128
+  },
+  {
+   "index": 8,
+   "label": "PaDO's WORST test scene",
+   "note": "rule: lowest PaDO PQ (>= 3 visible objects)",
+   "pq0": 0.0
+  }
+ ],
+ "headline": "PQ (things) x100: PaDO 38.0 | separate 35.5 | bottom-up 36.8",
+ "scene_pq_median": 0.42105263157894735
+}
